@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>UGN Worlds Launcher – Your next world starts here</title>
+<meta name="description" content="Official website for the UGN Worlds Launcher, the launcher for UGN Studios’ UGN Worlds, a Rust rewrite of Minecraft 26.3. Features a 3D voxel world you can rotate and mine, a launcher tour, server info for play.universalgaming.us, download cards for Windows and Android, an FAQ and community Discord links. Dark purple and cyan design.">
+<meta name="color-scheme" content="dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@600;700&family=Press+Start+2P&display=swap">
+<style>
+:root{--bg:#080b17;--sf:rgba(13,17,36,.8);--bd:rgba(255,255,255,.1);--tx:#e9ecfa;--mu:#9aa3c7;--vi:#7c5cf0;--cy:#3fd6ee;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:calc(76px + env(safe-area-inset-top,0px));background:var(--bg)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 17px/1.65 Barlow,system-ui,sans-serif}
+#gl2{position:fixed;inset:0;width:100%;height:100%;z-index:0;touch-action:pan-y}
+main{position:relative;z-index:1;pointer-events:none}
+section{padding:7rem 6vw}
+.hero{min-height:100vh;display:flex;align-items:center;padding-top:8rem}
+.box,.wide{pointer-events:auto}.box{max-width:600px}.wide{max-width:860px}
+h1,h2,h3{font-family:"Barlow Semi Condensed",Barlow,sans-serif;font-weight:700;margin:0;letter-spacing:-.01em;line-height:1.05}
+h1{font-size:clamp(3rem,7.5vw,5.6rem)}h2{font-size:clamp(2rem,4vw,3rem);margin-bottom:1rem}h3{font-size:1.25rem;margin-bottom:.4rem;line-height:1.2}
+p{margin:.6rem 0;color:var(--mu)}.lead{font-size:1.2rem;color:#c9cfeb;max-width:34em}
+.mark{font:400 .8rem "Press Start 2P",monospace;color:#fff;letter-spacing:.04em;text-decoration:none;text-shadow:2px 2px 0 #4c2fc2}.mark span{color:var(--cy);text-shadow:2px 2px 0 #0a4a5a}
+nav{position:fixed;top:0;left:0;right:0;z-index:6;display:flex;align-items:center;gap:2rem;padding:calc(.9rem + env(safe-area-inset-top,0px)) 6vw .9rem;background:linear-gradient(rgba(8,11,23,.94),rgba(8,11,23,.65));backdrop-filter:blur(10px);border-bottom:1px solid var(--bd)}
+nav .links{display:flex;align-items:center;gap:1.6rem;margin-left:auto;font-weight:500;font-size:.95rem}nav a{color:var(--mu);text-decoration:none}nav a:hover{color:#fff}nav .mark{color:#fff}
+.btn{display:inline-flex;align-items:center;font:600 1rem Barlow,sans-serif;color:#fff;background:var(--vi);border:1px solid #9b83ff;padding:.75rem 1.3rem;border-radius:8px;text-decoration:none;cursor:pointer}.btn:hover{background:#8d6fff}
+.btn.ghost{background:transparent;border-color:rgba(255,255,255,.22)}.btn.ghost:hover{background:rgba(255,255,255,.07)}.btn[aria-disabled=true]{opacity:.5;cursor:not-allowed}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--cy);outline-offset:3px}
+.row{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem}.meta{margin-top:1.4rem;font-size:.9rem}
+.panel{background:var(--sf);border:1px solid var(--bd);border-radius:12px;padding:1.5rem;backdrop-filter:blur(12px)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.6rem;margin-top:2rem}.cols>div{border-left:2px solid var(--vi);padding-left:1rem}.cols p{margin:0}
+.win{display:grid;grid-template-columns:170px 1fr;background:rgba(10,13,30,.94);border:1px solid var(--bd);border-radius:12px;overflow:hidden;margin-top:1.6rem}
+.side{padding:1rem;border-right:1px solid var(--bd);background:rgba(255,255,255,.02)}.side .mark{display:block;margin-bottom:1.2rem;font-size:.55rem;line-height:1.7}
+.tabs{display:flex;flex-direction:column;gap:.2rem}.tab{font:500 .95rem Barlow,sans-serif;text-align:left;color:var(--mu);background:none;border:0;border-radius:6px;padding:.5rem .7rem;cursor:pointer}.tab[aria-selected=true]{color:#fff;background:rgba(124,92,240,.25)}
+.bar{display:flex;justify-content:space-between;padding:.7rem 1.2rem;border-bottom:1px solid var(--bd);font-size:.85rem;color:var(--mu)}.bar b{color:var(--cy);font-weight:500}
+.body{padding:1.2rem;min-height:190px}.body p{margin:.4rem 0}.body b{color:#fff}.ok{color:#4ade80}.warn{color:#fbbf24}
+.addr{display:flex;align-items:center;gap:.8rem;flex-wrap:wrap;margin:1.4rem 0}.addr code{background:rgba(255,255,255,.06);border:1px solid var(--bd);padding:.65rem 1rem;border-radius:8px;color:var(--cy);font:500 1.05rem ui-monospace,Consolas,monospace}
+.modes{border-top:1px solid var(--bd)}.modes div{display:flex;gap:1rem;padding:.8rem 0;border-bottom:1px solid var(--bd)}.modes b{min-width:160px;color:#fff;font-weight:600}.modes span{color:var(--mu)}
+ol{padding-left:1.2rem;color:var(--mu)}ol li{margin:.5rem 0}ol b{color:#fff;font-weight:600}
+.dl{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1.5rem}.dl .btn{margin-top:.8rem}
+details{border-bottom:1px solid var(--bd);padding:1rem 0}summary{cursor:pointer;font-weight:600;color:#fff;font-size:1.05rem}details p{margin:.6rem 0 0}
+#hud{position:fixed;right:max(1rem,env(safe-area-inset-right));bottom:calc(1rem + env(safe-area-inset-bottom,0px));z-index:5;background:var(--sf);border:1px solid var(--bd);border-radius:10px;padding:.5rem .9rem;font-size:.85rem;line-height:1.5;backdrop-filter:blur(10px);color:var(--mu)}#hud b{color:#fff;font-weight:600}
+#hint{position:fixed;left:50%;bottom:calc(1rem + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:5;font-size:.85rem;color:var(--mu);background:var(--sf);padding:.4rem 1rem;border-radius:20px;border:1px solid var(--bd);transition:opacity .6s;pointer-events:none;white-space:nowrap}
+#toast{position:fixed;top:calc(4.8rem + env(safe-area-inset-top,0px));left:50%;transform:translate(-50%,-250%);transition:transform .4s;z-index:9;background:#12172e;border:1px solid var(--vi);border-radius:10px;padding:.7rem 1.1rem;font-size:.9rem;max-width:90vw;pointer-events:none}#toast.show{transform:translate(-50%,0)}#toast b{display:block;color:#fff}
+footer{position:relative;z-index:1;padding:3.5rem 6vw 5rem;background:rgba(8,11,23,.95);border-top:1px solid var(--bd);color:var(--mu);font-size:.92rem}
+footer .fc{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2rem}footer h3{font-size:1rem;color:#fff;margin-bottom:.6rem}footer a{display:block;color:var(--mu);text-decoration:none;margin:.3rem 0}footer a:hover{color:#fff}footer small{display:block;max-width:60em;line-height:1.6}
+@media (max-width:900px){.hero{align-items:flex-end;padding-top:46vh}section{padding:4rem 5vw}.box,.wide{background:rgba(8,11,23,.84);padding:1.4rem;border-radius:14px;border:1px solid var(--bd)}nav .links a:not(.btn){display:none}.win{grid-template-columns:1fr}.side{border-right:0;border-bottom:1px solid var(--bd)}.tabs{flex-direction:row;flex-wrap:wrap}#hint{display:none}.dl{grid-template-columns:1fr}.modes div{flex-direction:column;gap:.1rem}footer .fc{grid-template-columns:1fr 1fr}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}#toast{transition:none}}
+#vc{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);padding:.25rem .9rem;border:1px solid var(--bd);border-radius:20px;font-size:.85rem;color:var(--mu);background:rgba(255,255,255,.04);white-space:nowrap;margin-top:calc(env(safe-area-inset-top,0px)/2)}#vc[hidden]{display:none}#vc b{color:#fff;font-weight:600}
+@media (max-width:560px){#vc{top:100%;margin-top:.5rem;transform:translateX(-50%)}}
+</style>
+<link rel="canonical" href="https://universal-gaming.github.io/UGN-Launcher/">
+</head>
+<body>
+<canvas id="gl" hidden></canvas><canvas id="gl2" aria-label="Interactive 3D floating island world. Click blocks to mine them, drag to spin."></canvas>
+<div id="hint">Drag to rotate. Click a block to mine it.</div>
+<div id="toast" role="status"></div>
+<div id="hud" aria-live="polite"><div>Shards: <b id="sh">0</b> · <b id="rk">Scout</b></div><div>Streak: <b id="st">1</b> day</div></div>
+<nav><a class="mark" href="#top">UGN <span>Worlds</span></a><div id="vc" hidden>Visitors: <b id="vcn">0</b></div><div class="links"><a href="#features">Features</a><a href="#launcher">Launcher</a><a href="#servers">Servers</a><a href="#faq">FAQ</a><a class="btn" href="#download">Download</a></div></nav>
+<main>
+<section class="hero" id="top"><div class="box">
+<h1>UGN Worlds Launcher</h1>
+<p class="lead" style="margin-top:1.4rem">Your next world starts here. Install and manage UGN Worlds, UGN Studios’ from-scratch Rust rewrite of Minecraft 26.3, and jump straight onto Universal Gaming Network.</p>
+<div class="row"><a class="btn" href="#download">Download</a><a class="btn ghost" href="https://discord.gg/nqyDzzQUwm" target="_blank" rel="noopener">Join the Discord</a></div>
+<p class="meta">Preview 1 · v0.1.0 · Minecraft Java Edition 26.3</p>
+</div></section>
+<section id="features"><div class="wide">
+<h2>The Minecraft you know, on a new engine</h2>
+<p class="lead">UGN Worlds is a ground-up Rust rewrite of Minecraft 26.3. Compatibility with existing worlds and servers is a development goal.</p>
+<div class="cols">
+<div><h3>Vanilla gameplay</h3><p>Survival, creative and hardcore in every dimension, with the same terrain, mobs, villagers and redstone.</p></div>
+<div><h3>Your worlds stay yours</h3><p>Saves live in a separate game folder, so installing or updating a build never touches them.</p></div>
+<div><h3>Servers built in</h3><p>Save servers in the launcher and connect to Universal Gaming Network in a couple of clicks.</p></div>
+<div><h3>Bring your own copy</h3><p>UGN Worlds ships no Minecraft files. You need your own copy of Minecraft: Java Edition.</p></div>
+</div></div></section>
+<section id="launcher"><div class="wide">
+<h2>A launcher that stays out of the way</h2>
+<p class="lead">Home, Library, Mods, Servers and Settings in one window. Click through to see what each does.</p>
+<div class="win"><div class="side"><span class="mark">UGN<br><span>Worlds</span></span><div class="tabs" role="tablist" id="tabs"></div></div>
+<div><div class="bar"><span id="wt">Home</span><b>Local preview</b></div><div class="body" id="wb" role="tabpanel"></div></div></div>
+</div></section>
+<section id="servers"><div class="wide">
+<h2>Play on Universal Gaming Network</h2>
+<p class="lead">Universal SMP is currently playable. Other listed modes are planned. Java and Bedrock players share the Universal SMP world.</p>
+<div class="addr"><code id="ip">play.universalgaming.us</code><button class="btn" id="copy">Copy address</button></div>
+<div class="modes">
+<div><b>Universal SMP</b><span>Custom bosses and gear, plushies, furniture and land claims.</span></div>
+<div><b>Factions</b><span>Form a faction, claim territory and raid your rivals.</span></div>
+<div><b>Box SMP</b><span>Fast survival in a compact box world.</span></div>
+<div><b>Skyblock</b><span>Start on a tiny island and grow it into an empire.</span></div>
+<div><b>Universal Modpack</b><span>Modded Minecraft on UGN’s own pack. Ask in Discord for the pack.</span></div>
+</div></div></section>
+<section id="download"><div class="wide">
+<h2>Download</h2>
+<p class="lead">Preview 1 · v0.1.0 · Minecraft Java Edition 26.3</p>
+<ol><li><b>Own Minecraft: Java Edition.</b> UGN Worlds doesn’t include the game files.</li>
+<li><b>Download the build</b> for your device below.</li>
+<li><b>Import it in the launcher.</b> Open Library, choose Import a game build, then press Play.</li></ol>
+<div class="dl">
+<div class="panel"><h3>Windows</h3><p>For Windows PCs.</p><a class="btn" href="https://github.com/Universal-Gaming/UGN-Worlds/releases" target="_blank" rel="noopener">Download</a></div>
+<div class="panel"><h3>Android</h3><p>For phones and tablets.</p><span class="btn ghost" aria-disabled="true">Coming soon</span></div></div>
+<p class="meta">Preview 1 updates are manual: install a newer package to update. Microsoft account sign-in is still being set up.</p>
+<div class="row"><a class="btn ghost" href="https://github.com/Universal-Gaming/UGN-Worlds" target="_blank" rel="noopener">View the repository</a><a class="btn ghost" href="https://www.universalgaming.us/" target="_blank" rel="noopener">Official Site</a></div>
+</div></section>
+<section id="faq"><div class="wide">
+<h2>Questions</h2>
+<details><summary>Do I need to own Minecraft?</summary><p>Yes. UGN Worlds ships no Minecraft files, so you need your own copy of Minecraft: Java Edition.</p></details>
+<details><summary>Will my worlds be safe?</summary><p>Worlds live in a separate game folder, so installing or updating a UGN Worlds build doesn’t touch them.</p></details>
+<details><summary>Can I join servers?</summary><p>Server compatibility is under development. The launcher includes a Servers tab for saving addresses.</p></details>
+<details><summary>How do updates work?</summary><p>Preview 1 uses manual package updates. Download a newer package and import it from the Library tab.</p></details>
+<details><summary>Is this an official Minecraft product?</summary><p>No. UGN Worlds is a UGN Studios project and isn’t made by or affiliated with Mojang or Microsoft.</p></details>
+</div></section>
+<section id="community"><div class="box">
+<h2>Join the community</h2>
+<p class="lead">Chat with other players, get help and share your builds.</p>
+<div class="row"><a class="btn" href="https://discord.gg/nqyDzzQUwm" target="_blank" rel="noopener">Community Discord</a><a class="btn ghost" href="https://discord.gg/h5YPnGNJCQ" target="_blank" rel="noopener">UGN Studios</a><a class="btn ghost" href="https://www.universalgaming.us/" target="_blank" rel="noopener">Official Site</a></div>
+<div hidden><span id="qs"></span><i id="qb"></i><span id="qm"></span><span id="splash"></span></div>
+</div></section>
+</main>
+<footer><div class="fc"><div><a class="mark" href="#top" style="display:inline-block">UGN <span>Worlds</span></a><p>A UGN Studios project.</p></div>
+<div><h3>Product</h3><a href="#features">Features</a><a href="#launcher">Launcher</a><a href="#download">Download</a></div>
+<div><h3>Community</h3><a href="https://discord.gg/nqyDzzQUwm" target="_blank" rel="noopener">Discord</a><a href="https://discord.gg/h5YPnGNJCQ" target="_blank" rel="noopener">UGN Studios</a><a href="#servers">Servers</a></div>
+<div><h3>Project</h3><a href="https://github.com/Universal-Gaming/UGN-Worlds" target="_blank" rel="noopener">Repository</a><a href="https://www.universalgaming.us/" target="_blank" rel="noopener">Official Site</a></div></div>
+<small>UGN Worlds is not an official Minecraft product and is not made by or affiliated with Mojang or Microsoft. © 2026 Universal Gaming Network.</small></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(function(){
+var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+/* ---------- persistent progress ---------- */
+var S={shards:0,streak:1,last:'',day:'',mined:0};
+try{var raw=localStorage.getItem('ugnworlds');if(raw)S=Object.assign(S,JSON.parse(raw));}catch(e){}
+var today=new Date().toISOString().slice(0,10);
+if(S.last!==today){var y=new Date(Date.now()-864e5).toISOString().slice(0,10);S.streak=S.last===y?S.streak+1:1;S.last=today;S.mined=0;}
+function save(){try{localStorage.setItem('ugnworlds',JSON.stringify(S));}catch(e){}}
+var ranks=[[250,'Worldsmith'],[100,'Architect'],[25,'Builder'],[0,'Scout']];
+var lastRank=null,tt;
+function toast(a,b){var el=document.getElementById('toast');el.innerHTML='<b>'+a+'</b>'+b;el.classList.add('show');clearTimeout(tt);tt=setTimeout(function(){el.classList.remove('show')},3500);}
+function ui(){var r=ranks.find(function(x){return S.shards>=x[0]});
+if(lastRank&&lastRank!==r[1])toast('Rank up','New rank: '+r[1]);lastRank=r[1];
+document.getElementById('sh').textContent=S.shards;document.getElementById('rk').textContent=r[1];document.getElementById('st').textContent=S.streak;
+var m=Math.min(S.mined,10);document.getElementById('qs').textContent=m+'/10';document.getElementById('qb').style.width=m*10+'%';
+document.getElementById('qm').textContent=m>=10?'Quest complete. Come back tomorrow for a new one. Streak: '+S.streak+' day'+(S.streak>1?'s':'')+'.':'Mine '+(10-m)+' more block'+(10-m>1?'s':'')+' to finish today’s quest.';}
+save();ui();
+window.UGN={reduce:reduce,award:function(){S.shards++;S.mined++;save();ui();if(S.mined===10)toast('Ten blocks mined','10 blocks today. Join the Discord and show your builds.');document.getElementById('hint').style.opacity=0;}};
+/* ---------- launcher tour ---------- */
+var T={Home:'<p><b>Let’s play.</b> Preview 1 / v0.1.0</p><p><span class="ok">✓</span> Game files: Prepared</p><p><span class="warn">●</span> Minecraft account: Not connected</p><p>Launch from here, or open the game folder and logs in one click.</p>',
+Library:'<p><b>Versions</b></p><p>The UGN Worlds client that came with your preview. Worlds live in a separate game folder.</p><p><span class="ok">●</span> UGN Worlds – Preview 1 · Latest · In use</p><p>Use <i>Import a game build</i> to add a newer package.</p>',
+Mods:'<p><b>Mods</b></p><p>Manage the mods installed for your UGN Worlds installation, then jump back to Home to play.</p>',
+Servers:'<p><b>Servers</b></p><p>Saved servers live here. Add <i>play.universalgaming.us</i> to join Universal Gaming Network.</p>',
+Settings:'<p><b>Settings</b></p><p>Account setup explains what’s needed to connect your Microsoft account for this preview.</p>'};
+var tabs=document.getElementById('tabs');
+Object.keys(T).forEach(function(k,i){var b=document.createElement('button');b.className='tab';b.role='tab';b.textContent=k;b.setAttribute('aria-selected',i===0);
+ b.onclick=function(){[].forEach.call(tabs.children,function(c){c.setAttribute('aria-selected',c===b)});document.getElementById('wt').textContent=k;document.getElementById('wb').innerHTML=T[k];};tabs.appendChild(b);});
+document.getElementById('wb').innerHTML=T.Home;
+var sp2=['Rebuilt in Rust!','Mine some blocks!','Made by UGN Studios!','Plays on any world!','Also on the network!'];document.getElementById('splash').textContent=sp2[Math.floor(Math.random()*sp2.length)];
+document.getElementById('copy').onclick=async function(){var b=this;try{await navigator.clipboard.writeText('play.universalgaming.us');b.textContent='Copied';}catch(e){b.textContent='Select address to copy';}setTimeout(function(){b.textContent='Copy address'},1800);};
+})();
+</script>
+<script>
+(function(){
+var U=window.UGN;if(!U||!window.THREE){document.getElementById('hint').hidden=true;return;}
+var reduce=U.reduce,cv=document.getElementById('gl2');
+var R;try{R=new THREE.WebGLRenderer({canvas:cv,antialias:true});}catch(e){cv.hidden=true;document.getElementById("hint").hidden=true;return;}R.setPixelRatio(Math.min(devicePixelRatio,1.5));
+var sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(42,1,.1,400),world=new THREE.Group(),ISL=[];sc.add(world);
+sc.fog=new THREE.Fog(0x070a1a,45,140);
+var TS=16,NT=10,ac=document.createElement('canvas');ac.width=TS*NT;ac.height=TS;var ax=ac.getContext('2d');
+function rnd(a){a=Math.sin(a*127.1)*43758.5453;return a-Math.floor(a);}
+function sh(b,r,j){var k=1+(r-.5)*j;return 'rgb('+(b[0]*k|0)+','+(b[1]*k|0)+','+(b[2]*k|0)+')';}
+var GR=[86,200,54],DI=[122,84,150],ST=[104,108,136],SN=[238,242,255],WA=[34,211,238],AM=[160,96,255],LG=[112,80,52],LV=[52,160,62],AV=[GR,DI,ST,SN,WA,AM,LG,LV];
+for(var i=0;i<NT;i++)for(var y=0;y<TS;y++)for(var x=0;x<TS;x++){var r=rnd(i*997+x*13+y*57.3),c;
+if(i==0)c=sh(GR,r,.35);else if(i==1)c=y<3+(r>.6?1:0)?sh(GR,r,.35):sh(DI,r,.3);else if(i==2)c=sh(DI,r,.3);
+else if(i==3)c=r>.92?sh([60,62,86],r,.2):sh(ST,r,.3);else if(i==4)c=sh(SN,r,.07);
+else if(i==5)c=y%6==0?'rgb(150,240,255)':sh(WA,r,.2);else if(i==6)c=(x+y)%7==0?'rgb(230,200,255)':sh(AM,r,.5);
+else if(i==7)c=sh(LG,rnd(x*3.1+i),.45);else if(i==8)c=r>.7?'rgb(30,100,44)':sh(LV,r,.5);
+else c=Math.max(Math.abs(x-7.5),Math.abs(y-7.5))%4<2?'rgb(160,124,78)':sh(LG,r,.3);
+ax.fillStyle=c;ax.fillRect(i*TS+x,y,1,1);}
+var tex=new THREE.CanvasTexture(ac);tex.magFilter=tex.minFilter=THREE.NearestFilter;
+var mat=new THREE.MeshBasicMaterial({map:tex,vertexColors:true});
+var TM=[0,[0,1,2],[2,2,2],[3,3,3],[4,4,3],[5,5,5],[6,6,6],[9,7,9],[8,8,8]];
+var D=[[1,0,0],[-1,0,0],[0,1,0],[0,-1,0],[0,0,1],[0,0,-1]],UA=[[0,0,-1],[0,0,1],[1,0,0],[1,0,0],[1,0,0],[-1,0,0]],VA=[[0,1,0],[0,1,0],[0,0,-1],[0,0,1],[0,1,0],[0,1,0]],SU=[-1,1,1,-1],SV=[-1,-1,1,1],AOB=[.42,.62,.8,1];
+function K(x,y,z){return x+','+y+','+z;}
+function make(rad,seed,big){var v=new Map(),H={},em=null;
+function set(x,y,z,t,keep){var k=K(x,y,z);if(keep&&v.has(k))return;v.set(k,t);}
+for(var x=-rad;x<=rad;x++)for(var z=-rad;z<=rad;z++){var r=Math.hypot(x,z);if(r>rad+.3)continue;
+var top=Math.round(1+(Math.sin(x*.55+seed)*Math.cos(z*.45+seed*2)*1.3+Math.sin((x+z)*.3+seed)*1.1)*(big?1:.5));
+if(big&&r<8)top+=Math.max(0,Math.round(5-Math.hypot(x-5,z+4)*1.1));
+var rv=big&&Math.abs(x+z*.6)<1.2&&top<4;if(rv){top=0;if(x>0&&(!em||r>em.r))em={x:x,z:z,r:r};}
+H[x+','+z]=[top,rv];var low=-Math.floor((rad-r)*(big?1.2:1.5)+rnd(x*7+z*3+seed)*2);
+for(var y=top;y>=low;y--){var t;if(y==top)t=rv?5:top>=5?4:top==4?3:1;else if(y>=top-2)t=top>=4?3:2;else t=(y<-1&&rnd(x*11+y*5+z*3+seed)>.88)?6:3;v.set(K(x,y,z),t);}}
+if(big){for(var a=-rad+1;a<rad;a++)for(var b=-rad+1;b<rad;b++){var h=H[a+','+b];
+if(h&&!h[1]&&h[0]>=1&&h[0]<=2&&Math.hypot(a,b)<rad-1.5&&rnd(a*31+b*17+seed)>.93){
+for(var q=1;q<=4;q++)set(a,h[0]+q,b,7);
+for(var i2=-2;i2<=2;i2++)for(var j2=-2;j2<=2;j2++)for(var c2=0;c2<=3;c2++)if(i2*i2+j2*j2+(c2-1.5)*(c2-1.5)<=5.2)set(a+i2,h[0]+3+c2,b+j2,8,1);}}
+[[-3,4,3],[-4,4,2],[-3,5,2]].forEach(function(p){var h=H[p[0]+','+p[1]];if(h&&!h[1])for(var q=1;q<=p[2];q++)set(p[0],h[0]+q,p[1],6);});}
+return {vox:v,em:em};}
+function build(I){var P=[],C=[],UV=[],IX=[],n=0,v=I.vox;
+v.forEach(function(t,k){var p=k.split(','),x=+p[0],y=+p[1],z=+p[2];
+for(var f=0;f<6;f++){var d=D[f];if(v.has(K(x+d[0],y+d[1],z+d[2])))continue;
+var u=UA[f],w=VA[f],tl=TM[t],ti=f==2?tl[0]:f==3?tl[2]:tl[1],sd=f==2?1:f==3?.5:f<2?.78:.66;
+for(var q=0;q<4;q++){var su=SU[q],sv=SV[q];
+P.push(x+d[0]*.5+(u[0]*su+w[0]*sv)*.5,y+d[1]*.5+(u[1]*su+w[1]*sv)*.5,z+d[2]*.5+(u[2]*su+w[2]*sv)*.5);
+var bx=x+d[0],by=y+d[1],bz=z+d[2];
+var s1=v.has(K(bx+u[0]*su,by+u[1]*su,bz+u[2]*su))?1:0,s2=v.has(K(bx+w[0]*sv,by+w[1]*sv,bz+w[2]*sv))?1:0,c3=v.has(K(bx+u[0]*su+w[0]*sv,by+u[1]*su+w[1]*sv,bz+u[2]*su+w[2]*sv))?1:0;
+var b=AOB[(s1&&s2)?0:3-s1-s2-c3]*sd;if(t==6)b=1.15;C.push(b,b,b);UV.push((ti+(su>0?.98:.02))/NT,sv>0?.98:.02);}
+IX.push(n,n+1,n+2,n,n+2,n+3);n+=4;}});
+if(I.mesh){I.g.remove(I.mesh);I.mesh.geometry.dispose();}
+var g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(P,3));g.setAttribute('color',new THREE.Float32BufferAttribute(C,3));g.setAttribute('uv',new THREE.Float32BufferAttribute(UV,2));g.setIndex(IX);
+I.mesh=new THREE.Mesh(g,mat);I.g.add(I.mesh);}
+function isl(rad,seed,big,px,py,pz,s){var d=make(rad,seed,big),g=new THREE.Group();g.position.set(px,py,pz);g.scale.setScalar(s);world.add(g);var I={vox:d.vox,em:d.em,g:g,mesh:null,by:py};build(I);ISL.push(I);return I;}
+var main=isl(9,1,true,0,0,0,1);isl(3,2,false,-13,5,-7,.9);isl(4,5,false,12,-4,9,.85);isl(3,8,false,3,9,-13,.8);
+var em=main.em||{x:6,z:-4,r:7.2},ox=em.x/em.r,oz=em.z/em.r;
+var WN=200,wp=new Float32Array(WN*3),wg=new THREE.BufferGeometry();wg.setAttribute('position',new THREE.BufferAttribute(wp,3));
+var wf=new THREE.Points(wg,new THREE.PointsMaterial({color:0x9cf3ff,size:.5,transparent:true,opacity:.85,depthWrite:false,blending:THREE.AdditiveBlending}));wf.frustumCulled=false;main.g.add(wf);
+var MN=140,mp=new Float32Array(MN*3),mg=new THREE.BufferGeometry();for(var i=0;i<MN;i++){mp[i*3]=(rnd(i)-.5)*50;mp[i*3+1]=(rnd(i+7)-.5)*30;mp[i*3+2]=(rnd(i+3)-.5)*50;}
+mg.setAttribute('position',new THREE.BufferAttribute(mp,3));
+var motes=new THREE.Points(mg,new THREE.PointsMaterial({color:0xa78bfa,size:.3,transparent:true,opacity:.8,depthWrite:false,blending:THREE.AdditiveBlending}));motes.frustumCulled=false;world.add(motes);
+var sp=[];for(var i=0;i<900;i++){var a=rnd(i)*6.283,b=Math.acos(rnd(i+1)*2-1);sp.push(150*Math.sin(b)*Math.cos(a),150*Math.cos(b),150*Math.sin(b)*Math.sin(a));}
+var sgm=new THREE.BufferGeometry();sgm.setAttribute('position',new THREE.Float32BufferAttribute(sp,3));
+var smat=new THREE.PointsMaterial({size:2,sizeAttenuation:false,transparent:true,fog:false,color:0xcfd6ff}),stars=new THREE.Points(sgm,smat);sc.add(stars);
+function sq(c1,c2,s){var k=document.createElement('canvas');k.width=k.height=64;var x=k.getContext('2d'),g=x.createRadialGradient(32,32,8,32,32,32);g.addColorStop(0,c2);g.addColorStop(1,'rgba(0,0,0,0)');x.fillStyle=g;x.fillRect(0,0,64,64);x.fillStyle=c1;x.fillRect(22,22,20,20);var sp=new THREE.Sprite(new THREE.SpriteMaterial({map:new THREE.CanvasTexture(k),fog:false,depthWrite:false}));sp.scale.setScalar(s);sc.add(sp);return sp;}
+var sun=sq('#fff3b0','rgba(255,190,70,.6)',34),moon=sq('#dfe6ff','rgba(140,150,255,.5)',24);
+var cmat=new THREE.MeshBasicMaterial({color:0xffffff,transparent:true,opacity:.8}),cgm=new THREE.BoxGeometry(4,1,2.5),cls=new THREE.Group();sc.add(cls);
+for(var i=0;i<9;i++){var cg=new THREE.Group();for(var j=0;j<4;j++){var q=new THREE.Mesh(cgm,cmat);q.position.set(j*3.6,(j%2)*.5,(j%3)*1.6);cg.add(q);}cg.position.set(-60+i*14,18+rnd(i)*10,-30-rnd(i+4)*30);cls.add(cg);}
+var night=new THREE.Color(0x070a1a),day=new THREE.Color(0x6fb6ff),dusk=new THREE.Color(0x8a4fd0),sk=new THREE.Color();sc.background=sk;
+var ray=new THREE.Raycaster(),mv=new THREE.Vector2(),hov=false,drag=0,lx=0,ly=0,mvd=0,vel=0,yaw=0,pitch=.38,mx=0,my=0;
+var ol=new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.BoxGeometry(1.03,1.03,1.03)),new THREE.LineBasicMaterial({color:0xffffff}));ol.visible=false;
+function pick(){ray.setFromCamera(mv,cam);var h=ray.intersectObjects(ISL.map(function(I){return I.mesh;}))[0];if(!h)return null;
+var I=ISL.filter(function(I){return I.mesh===h.object;})[0],p=h.object.worldToLocal(h.point.clone()).addScaledVector(h.face.normal,-.5);return {I:I,x:Math.round(p.x),y:Math.round(p.y),z:Math.round(p.z)};}
+var PM={},parts=[],pg=new THREE.BoxGeometry(.3,.3,.3);
+function burst(pos,t){var m=PM[t]||(PM[t]=new THREE.MeshBasicMaterial({color:new THREE.Color('rgb('+AV[t-1].join(',')+')')}));
+for(var i=0;i<12;i++){var o=new THREE.Mesh(pg,m);o.position.copy(pos);o.userData={v:new THREE.Vector3((Math.random()-.5)*.3,Math.random()*.25,(Math.random()-.5)*.3),l:1};sc.add(o);parts.push(o);}}
+function mine(){var p=pick();if(!p)return;var k=K(p.x,p.y,p.z),t=p.I.vox.get(k);if(!t)return;p.I.vox.delete(k);build(p.I);
+burst(p.I.g.localToWorld(new THREE.Vector3(p.x,p.y,p.z)),t);U.award();setTimeout(function(){p.I.vox.set(k,t);build(p.I);},9000);}
+function onUI(t){return t.closest&&t.closest('.box,.wide,#hud,nav,.btn,a,button,summary');}
+addEventListener('pointermove',function(e){mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5;mv.x=mx*2;mv.y=-my*2;hov=!onUI(e.target);
+if(drag){var dx=e.clientX-lx;yaw+=dx*.008;vel=dx*.008;pitch=Math.max(.08,Math.min(1.1,pitch+(e.clientY-ly)*.006));mvd+=Math.abs(dx)+Math.abs(e.clientY-ly);lx=e.clientX;ly=e.clientY;}});
+addEventListener('pointerdown',function(e){if(onUI(e.target))return;drag=1;lx=e.clientX;ly=e.clientY;mvd=0;mv.x=e.clientX/innerWidth*2-1;mv.y=-e.clientY/innerHeight*2+1;});
+addEventListener('pointerup',function(e){if(drag&&mvd<8){mv.x=e.clientX/innerWidth*2-1;mv.y=-e.clientY/innerHeight*2+1;mine();}drag=0;});
+addEventListener('pointercancel',function(){drag=0;});
+function size(){R.setSize(innerWidth,innerHeight,false);cam.aspect=innerWidth/innerHeight;cam.updateProjectionMatrix();}addEventListener('resize',size);size();
+var T0=performance.now();
+function loop(){var t=reduce?0:(performance.now()-T0)/1000,sy=scrollY/Math.max(1,document.body.scrollHeight-innerHeight),wide=innerWidth>900;
+if(!drag){yaw+=vel;vel*=.94;if(!reduce)yaw+=.0016;}
+world.rotation.y=yaw+mx*.35+sy*6.283;
+world.position.x+=((wide?4:0)-world.position.x)*.06;world.position.y+=((wide?-1:3.6)-world.position.y)*.06;
+ISL.forEach(function(I,i){I.g.position.y=I.by+(i?Math.sin(t*.7+i*2)*.8:Math.sin(t*.6)*.3);});
+var dist=(wide?30:42)-Math.sin(sy*Math.PI)*6;cam.position.set(0,Math.sin(pitch)*dist+3,Math.cos(pitch)*dist);cam.lookAt(0,0,0);
+if(hov&&!drag){var p=pick();if(p){ol.visible=true;p.I.g.add(ol);ol.position.set(p.x,p.y,p.z);}else ol.visible=false;}else ol.visible=false;
+var ang=.55+t/140*6.283+sy*Math.PI,sH=Math.sin(ang),dk=THREE.MathUtils.smoothstep(sH,-.15,.3);
+sk.copy(night).lerp(day,dk);sk.lerp(dusk,Math.max(0,1-Math.abs(sH)*4)*.55);sc.fog.color.copy(sk);
+sun.position.set(Math.cos(ang)*110,sH*110,-70);moon.position.set(-Math.cos(ang)*110,-sH*110,-70);smat.opacity=1-dk;stars.rotation.y=t*.01;
+mat.color.setRGB(.5+.5*dk,.5+.5*dk,.68+.32*dk);cmat.color.setRGB(.25+.75*dk,.27+.73*dk,.42+.58*dk);cls.position.x=(t*1.2)%14;
+for(var i=0;i<WN;i++){var f=(t*.35+i/WN*3.7)%1,o=.6+f*1.8;wp[i*3]=em.x+ox*o+(rnd(i)-.5)*.9;wp[i*3+1]=.4-f*f*28;wp[i*3+2]=em.z+oz*o+(rnd(i+9)-.5)*.9;}wg.attributes.position.needsUpdate=true;
+for(var i=0;i<MN;i++){mp[i*3+1]=((mp[i*3+1]+15+(reduce?0:.012))%30)-15;}mg.attributes.position.needsUpdate=true;
+for(var i=parts.length-1;i>=0;i--){var o=parts[i];o.position.add(o.userData.v);o.userData.v.y-=.012;o.userData.l-=.022;o.scale.setScalar(Math.max(o.userData.l,0));if(o.userData.l<=0){sc.remove(o);parts.splice(i,1);}}
+R.render(sc,cam);requestAnimationFrame(loop);}
+loop();
+})();
+</script>
+
+</body>
+</html>
