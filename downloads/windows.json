@@ -1,13 +1,13 @@
 {
-  "version": "0.1.0-preview.2",
+  "version": "0.1.0-preview.3",
   "platform": "windows-x64",
   "filename": "UGN-Worlds-Setup-Windows-x64.exe",
-  "download_url": "https://github.com/Universal-Gaming/UGN-Launcher/releases/download/ugn-worlds-preview-2-20261215/UGN-Worlds-Setup-Windows-x64.exe",
-  "release_url": "https://github.com/Universal-Gaming/UGN-Launcher/releases/tag/ugn-worlds-preview-2-20261215",
-  "sha256": "ea271c722e97d89ea36feb4846b338358c851c713d66e72c0e7b986c9896cbd5",
-  "bytes": 328709144,
-  "source_revision": "49e78a6900e1e2019131d8938087b43249b24776",
-  "source_url": "https://github.com/Universal-Gaming/UGN-Worlds/tree/49e78a6900e1e2019131d8938087b43249b24776",
-  "source_download_url": "https://github.com/Universal-Gaming/UGN-Launcher/releases/download/ugn-worlds-preview-2-20261215/UGN-Worlds-Source-49e78a6900.zip",
+  "download_url": "https://github.com/Universal-Gaming/UGN-Launcher/releases/download/ugn-worlds-preview-3-20261215/UGN-Worlds-Setup-Windows-x64.exe",
+  "release_url": "https://github.com/Universal-Gaming/UGN-Launcher/releases/tag/ugn-worlds-preview-3-20261215",
+  "sha256": "08fa7f4ea995adb8b062b0cf1d444c91ad2e90cf727cf37e5c9c64bb2dff7b1f",
+  "bytes": 328958759,
+  "source_revision": "4a81cd698ff475186f13dabb8084fc5839ec8035",
+  "source_url": "https://github.com/Universal-Gaming/UGN-Worlds/tree/4a81cd698ff475186f13dabb8084fc5839ec8035",
+  "source_download_url": "https://github.com/Universal-Gaming/UGN-Launcher/releases/download/ugn-worlds-preview-3-20261215/UGN-Worlds-Source-4a81cd698f.zip",
   "unsigned": true
 }

@@ -26,3 +26,10 @@ account stores, authentication tokens, credentials or personal worlds.
 UGN Microsoft profile identity is separate from the compatibility provider's
 normal game ownership and multiplayer checks. Keep this distinction clear in
 the download instructions; local preview sessions remain single-player only.
+
+Preview 3 adds automatic detection of compatible UGN resources and pinned
+Minecraft: Java Edition 26.3 files, with Detect game files and Browse game folder
+controls for rescanning or selecting a custom location. Setup reuses compatible
+files and obtains missing or damaged files through the normal account flow.
+Detection and reuse do not move or overwrite the source installation, worlds or
+account stores, and do not replace sign-in or ownership checks.
