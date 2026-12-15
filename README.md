@@ -33,3 +33,16 @@ controls for rescanning or selecting a custom location. Setup reuses compatible
 files and obtains missing or damaged files through the normal account flow.
 Detection and reuse do not move or overwrite the source installation, worlds or
 account stores, and do not replace sign-in or ownership checks.
+
+Preview 4 adds a startup check of this repository's public Windows release
+metadata. It displays **Up to date** or asks the player to update. The player can
+defer the offer, review it later, or check manually. Updating opens the exact
+versioned Windows installer in the default browser; players save their game and
+close the launcher before running it. Existing Preview 3 and earlier users must
+install Preview 4 once to receive these notices. Network errors do not block play.
+Keep metadata and the installer card synchronized with each verified release.
+
+The Android port is in progress. No tested APK or matching Android release is
+available. Keep its card clear about that status and link the exact source
+revision's port report. Publish an Android download only after its native build,
+account flow, private resource preparation, controls and gameplay are tested.
