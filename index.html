@@ -6,6 +6,7 @@
 <title>UGN Worlds Launcher – Your next world starts here</title>
 <meta name="description" content="Official website for the UGN Worlds Launcher, the launcher for UGN Studios’ UGN Worlds, a Rust rewrite of Minecraft 26.3. Features a 3D voxel world you can rotate and mine, a launcher tour, server info for play.universalgaming.us, download cards for Windows and Android, an FAQ and community Discord links. Dark purple and cyan design.">
 <meta name="color-scheme" content="dark">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@600;700&family=Press+Start+2P&display=swap">
 <style>
@@ -39,6 +40,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 .modes{border-top:1px solid var(--bd)}.modes div{display:flex;gap:1rem;padding:.8rem 0;border-bottom:1px solid var(--bd)}.modes b{min-width:160px;color:#fff;font-weight:600}.modes span{color:var(--mu)}
 ol{padding-left:1.2rem;color:var(--mu)}ol li{margin:.5rem 0}ol b{color:#fff;font-weight:600}
 .dl{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1.5rem}.dl .btn{margin-top:.8rem}
+.release-details{display:grid;grid-template-columns:auto 1fr;gap:.25rem 1rem;margin:1rem 0;font-size:.9rem}.release-details dt{color:var(--mu)}.release-details dd{margin:0;min-width:0;overflow-wrap:anywhere;color:var(--tx)}.download-hash{display:block;overflow-wrap:anywhere;white-space:normal;font:400 .8rem/1.7 ui-monospace,Consolas,monospace;color:var(--cy)}.dl a:not(.btn){color:var(--cy)}.download-notes{margin-top:1.2rem;padding-left:1rem;border-left:2px solid var(--cy)}.download-notes b{color:var(--tx)}
 details{border-bottom:1px solid var(--bd);padding:1rem 0}summary{cursor:pointer;font-weight:600;color:#fff;font-size:1.05rem}details p{margin:.6rem 0 0}
 #hud{position:fixed;right:max(1rem,env(safe-area-inset-right));bottom:calc(1rem + env(safe-area-inset-bottom,0px));z-index:5;background:var(--sf);border:1px solid var(--bd);border-radius:10px;padding:.5rem .9rem;font-size:.85rem;line-height:1.5;backdrop-filter:blur(10px);color:var(--mu)}#hud b{color:#fff;font-weight:600}
 #hint{position:fixed;left:50%;bottom:calc(1rem + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:5;font-size:.85rem;color:var(--mu);background:var(--sf);padding:.4rem 1rem;border-radius:20px;border:1px solid var(--bd);transition:opacity .6s;pointer-events:none;white-space:nowrap}
@@ -92,23 +94,24 @@ footer .fc{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:2rem;margin-bo
 <div><b>Universal Modpack</b><span>Modded Minecraft on UGN’s own pack. Ask in Discord for the pack.</span></div>
 </div></div></section>
 <section id="download"><div class="wide">
-<h2>Download</h2>
-<p class="lead">Preview 1 · v0.1.0 · Minecraft Java Edition 26.3</p>
-<ol><li><b>Own Minecraft: Java Edition.</b> UGN Worlds doesn’t include the game files.</li>
-<li><b>Download the build</b> for your device below.</li>
-<li><b>Import it in the launcher.</b> Open Library, choose Import a game build, then press Play.</li></ol>
+<h2>Download UGN Worlds</h2>
+<p class="lead">Windows installer · Preview 2 · v0.1.0-preview.2</p>
+<ol><li><b>Install UGN Worlds.</b> Download and run the Windows installer. It includes the launcher, native UGN game and runtime support. Windows may request administrator approval to install or update the included Microsoft Visual C++ runtime. UGN Worlds itself installs for your Windows account.</li>
+<li><b>Complete first-run setup.</b> An internet connection and your own Minecraft: Java Edition account are required to prepare this preview’s compatibility resources.</li>
+<li><b>Choose online play.</b> Use <b>Join UGN server</b> for <span>play.universalgaming.us</span>. <b>Play local preview</b> starts a separate single-player test session.</li></ol>
 <div class="dl">
-<div class="panel"><h3>Windows</h3><p>For Windows PCs.</p><a class="btn" href="https://github.com/Universal-Gaming/UGN-Worlds/releases" target="_blank" rel="noopener">Download</a></div>
+<div class="panel"><h3>Windows x64</h3><p>UGN Studios development preview for 64-bit Windows PCs.</p><a class="btn" id="windows-download" href="https://github.com/Universal-Gaming/UGN-Launcher/releases/download/ugn-worlds-preview-2-20261215/UGN-Worlds-Setup-Windows-x64.exe">Download Windows installer</a><dl class="release-details"><dt>Version</dt><dd>0.1.0-preview.2</dd><dt>File</dt><dd>UGN-Worlds-Setup-Windows-x64.exe</dd><dt>Size</dt><dd id="windows-download-size">313.5 MiB (328,709,144 bytes)</dd></dl><details><summary>Verify your download</summary><p>Compare the installer’s SHA-256 with this published checksum.</p><code class="download-hash" id="windows-download-sha256">ea271c722e97d89ea36feb4846b338358c851c713d66e72c0e7b986c9896cbd5</code><p><a href="downloads/windows.json">Release metadata</a> · <a href="https://github.com/Universal-Gaming/UGN-Launcher/releases/tag/ugn-worlds-preview-2-20261215" target="_blank" rel="noopener">Release notes</a></p><p><a href="https://github.com/Universal-Gaming/UGN-Launcher/releases/download/ugn-worlds-preview-2-20261215/UGN-Worlds-Source-49e78a6900.zip">Source ZIP</a> · <a href="https://github.com/Universal-Gaming/UGN-Worlds/tree/49e78a6900e1e2019131d8938087b43249b24776" target="_blank" rel="noopener">Browse this build’s source</a></p></details></div>
 <div class="panel"><h3>Android</h3><p>For phones and tablets.</p><span class="btn ghost" aria-disabled="true">Coming soon</span></div></div>
-<p class="meta">Preview 1 updates are manual: install a newer package to update. Microsoft account sign-in is still being set up.</p>
+<div class="download-notes"><p><b>Unsigned development preview.</b> This build is still being tested. The installer includes UGN program files; licensed compatibility resources are downloaded privately during setup.</p><p>UGN Microsoft sign-in identifies your UGN profile. The separate compatibility account handles game ownership and online play. Credentials and personal worlds are never included in the download.</p></div>
 <div class="row"><a class="btn ghost" href="https://github.com/Universal-Gaming/UGN-Worlds" target="_blank" rel="noopener">View the repository</a><a class="btn ghost" href="https://www.universalgaming.us/" target="_blank" rel="noopener">Official Site</a></div>
 </div></section>
 <section id="faq"><div class="wide">
 <h2>Questions</h2>
 <details><summary>Do I need to own Minecraft?</summary><p>Yes. UGN Worlds ships no Minecraft files, so you need your own copy of Minecraft: Java Edition.</p></details>
 <details><summary>Will my worlds be safe?</summary><p>Worlds live in a separate game folder, so installing or updating a UGN Worlds build doesn’t touch them.</p></details>
-<details><summary>Can I join servers?</summary><p>Server compatibility is under development. The launcher includes a Servers tab for saving addresses.</p></details>
-<details><summary>How do updates work?</summary><p>Preview 1 uses manual package updates. Download a newer package and import it from the Library tab.</p></details>
+<details><summary>Can I join servers?</summary><p>Use <b>Join UGN server</b> in the launcher to connect to play.universalgaming.us through the compatibility account. Server compatibility remains in development. <b>Play local preview</b> deliberately starts a single-player session with multiplayer unavailable.</p></details>
+<details><summary>Why does Microsoft sign-in not unlock multiplayer?</summary><p>Your UGN Microsoft profile and the compatibility game account serve different purposes. Online play requires the compatibility provider’s normal account and ownership checks. Complete that sign-in when the launcher asks.</p></details>
+<details><summary>How do updates work?</summary><p>Download and run a newer Windows installer when a preview is released. Personal worlds and account credentials live separately from the installed program files.</p></details>
 <details><summary>Is this an official Minecraft product?</summary><p>No. UGN Worlds is a UGN Studios project and isn’t made by or affiliated with Mojang or Microsoft.</p></details>
 </div></section>
 <section id="community"><div class="box">
@@ -145,11 +148,11 @@ document.getElementById('qm').textContent=m>=10?'Quest complete. Come back tomor
 save();ui();
 window.UGN={reduce:reduce,award:function(){S.shards++;S.mined++;save();ui();if(S.mined===10)toast('Ten blocks mined','10 blocks today. Join the Discord and show your builds.');document.getElementById('hint').style.opacity=0;}};
 /* ---------- launcher tour ---------- */
-var T={Home:'<p><b>Let’s play.</b> Preview 1 / v0.1.0</p><p><span class="ok">✓</span> Game files: Prepared</p><p><span class="warn">●</span> Minecraft account: Not connected</p><p>Launch from here, or open the game folder and logs in one click.</p>',
+var T={Home:'<p><b>Choose how to play.</b> Windows development preview</p><p><b>Join UGN server</b> opens an authenticated online session.</p><p><b>Play local preview</b> starts a separate single-player test session.</p><p>Complete first-run resource setup and compatibility account sign-in before online play.</p>',
 Library:'<p><b>Versions</b></p><p>The UGN Worlds client that came with your preview. Worlds live in a separate game folder.</p><p><span class="ok">●</span> UGN Worlds – Preview 1 · Latest · In use</p><p>Use <i>Import a game build</i> to add a newer package.</p>',
 Mods:'<p><b>Mods</b></p><p>Manage the mods installed for your UGN Worlds installation, then jump back to Home to play.</p>',
 Servers:'<p><b>Servers</b></p><p>Saved servers live here. Add <i>play.universalgaming.us</i> to join Universal Gaming Network.</p>',
-Settings:'<p><b>Settings</b></p><p>Account setup explains what’s needed to connect your Microsoft account for this preview.</p>'};
+Settings:'<p><b>Settings</b></p><p>UGN Microsoft sign-in manages your UGN profile. The separate compatibility account handles game ownership and online sessions.</p>'};
 var tabs=document.getElementById('tabs');
 Object.keys(T).forEach(function(k,i){var b=document.createElement('button');b.className='tab';b.role='tab';b.textContent=k;b.setAttribute('aria-selected',i===0);
  b.onclick=function(){[].forEach.call(tabs.children,function(c){c.setAttribute('aria-selected',c===b)});document.getElementById('wt').textContent=k;document.getElementById('wb').innerHTML=T[k];};tabs.appendChild(b);});
