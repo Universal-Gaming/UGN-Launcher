@@ -3,6 +3,43 @@
 These files are unchanged application-window/renderer captures, not interface
 mockups. Current candidate and historical captures have separate scopes below.
 
+## Android UGN Rust Launcher Preview 6
+
+These genuine December 29, 2026 emulator captures show ordinary first start and
+rotation of the exact signed public experimental APK, without a connected account,
+resource import or game launch. They were visually reviewed for private paths,
+identity and credentials and copied without alteration. The Android status bar
+and system navigation are part of the real captures.
+
+| File | State and dimensions | SHA-256 |
+| --- | --- | --- |
+| `ugn-rust-launcher-android-preview-6-portrait.png` | First ordinary launcher UI, Play disabled, 1080 x 2400 | `f7c5024473a8793ee6534f9bfdefaffa355a812108c41d6ab37f23049578da09` |
+| `ugn-rust-launcher-android-preview-6-landscape.png` | Same APK after rotation, 2400 x 1080 | `96d6797a81fab166724d8b0d443c95915b818906e22bfaee48de3e63aa38d54e` |
+
+App source: `189d346c07cf6c81f95ffbaf208489f169e004e2`. Independently built native
+source: `5dad6a20020405eb5f55852751ce54717560983c`. The 324,530,888-byte
+`UGN-Rust-Launcher-Android.apk` has SHA-256
+`d2c184678fa0bc25034d2773e45eb48ac969c0e9f427882eb55478288f30dbc0`.
+The source images are retained as `first-start-portrait.png` and `landscape.png`
+in the private `runtime-qa-189d346c07-r2` evidence, separate from user devices.
+
+The exact APK installed in a fresh Android API 36 x86_64 emulator with 16 KiB pages.
+Actual packaged native-library loading, ordinary first UI, rotation, Home/resume
+and Back checks passed. Native game activity was not started. No authentication,
+private resources or game assets were supplied. Physical ARM64 devices, older
+Android versions, resource import, selected owning profile and gameplay remain
+unverified. API 26 is a declared minimum, not a tested-device result. The absent
+Android update feed explains the actual first-start update warning.
+
+The [published experimental release](https://github.com/Universal-Gaming/UGN-Launcher/releases/tag/ugn-worlds-android-preview-6-20261229)
+contains matching source, checksums, native build proof, packaging verification
+and the separate [exact-APK UI report](https://github.com/Universal-Gaming/UGN-Launcher/releases/download/ugn-worlds-android-preview-6-20261229/UGN-Rust-Launcher-Android-UI-Test.json).
+The public UI report's SHA-256 is
+`9c730719581aeb8d41142c412fde2ed04778e99f1b55e5a8a5b1278e3fbdf842`.
+UI testing and publication do not establish Microsoft/Minecraft approval or a
+fully accepted game release. Android requires a privately prepared resource ZIP;
+automatic mobile resource provisioning is not implemented.
+
 ## Historical UGN Worlds Preview 1
 
 The December 15, 2026 captures show Preview 1 and are explicitly historical on

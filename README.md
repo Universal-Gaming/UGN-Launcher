@@ -15,23 +15,28 @@ ended at Minecraft Services HTTP 403 before a verified owning profile; its speci
 cause was not retained. Real game authorization, owning-account resource setup,
 gameplay and clean Windows acceptance remain unverified.
 
-The current page draft has separate Windows and Android testing cards. The
-Windows installer is being rebuilt after a long-installation-path failure;
-rebuilt-package checks are pending and no new download is linked. Android is
-still compiling; APK installation/device checks are pending and no APK is linked. Do not invent
-an APK, hash or download URL, or turn a planned file into a disabled download
-button. Add actual release links only after the owner supplies and verifies the
-exact uploaded files, tag, source revision, sizes and hashes.
+The page has separate Windows and Android testing cards. The Windows installer
+is being rebuilt after a long-installation-path failure; rebuilt-package checks
+are pending and no new Windows download is linked. The genuine signed
+[Android Preview 6 prerelease](https://github.com/Universal-Gaming/UGN-Launcher/releases/tag/ugn-worlds-android-preview-6-20261229)
+is available for launcher-interface testing. All nine public release assets were
+downloaded and matched the reviewed sizes and SHA-256 values before linking.
 
 Windows and Android use separate experimental prereleases in the distribution
-repository: the Windows `ugn-worlds-preview-6-*` and Android
-`ugn-worlds-android-preview-6-*` tag families. These are release-planning patterns,
-not existing assets or download URLs. Keep each platform's exact source, hashes
-and test evidence separate when the owner supplies its actual published tag.
-Android currently requires a private prepared-resource ZIP import; it does not
-automatically provision game files, and supported Android gameplay is unverified.
+repository. Windows `ugn-worlds-preview-6-20261229` remains a plan, not an
+available download. Android `ugn-worlds-android-preview-6-20261229` is an actual
+published prerelease, not the latest accepted game release. Its app source is
+`189d346c07cf6c81f95ffbaf208489f169e004e2`; its independently built native source
+is `5dad6a20020405eb5f55852751ce54717560983c`. The exact 324,530,888-byte APK has
+SHA-256 `d2c184678fa0bc25034d2773e45eb48ac969c0e9f427882eb55478288f30dbc0`.
+It installed, opened, loaded its packaged native library, rotated and resumed in
+one fresh Android API 36 x86_64 emulator with 16 KiB pages. Android currently requires
+a private prepared-resource ZIP import; it does not automatically provision game
+files. Import, authenticated game access, gameplay, physical ARM64 devices and
+older Android releases remain unverified. API 26 is the declared minimum, not
+a tested-device result.
 
-The only installer offered by this page is explicitly **Historical UGN Worlds
+The only Windows installer offered by this page is explicitly **Historical UGN Worlds
 Preview 4**, version `0.1.0-preview.4`. Keep its actual filename, size, SHA-256,
 release and source links synchronized with the unchanged `downloads/windows.json`.
 Do not rename that artifact or change its source revision to the new product.
@@ -59,7 +64,7 @@ the same account's matching private owner proof, never authorize new downloads.
 The site contains no simulated current launcher UI, account status or installation
 progress. The interactive voxel background is decorative. Server address copying
 does not establish live server availability, protocol compatibility or a successful
-new-client game session. Android has no verified APK.
+new-client game session. Android's emulator UI checks do not verify a game session.
 
 ## Images and attribution
 
@@ -72,13 +77,19 @@ remain as historical source-matched artwork; this website presentation does not
 claim that previously published or candidate application binaries use the new
 mark.
 
+Two unmodified December 29 Android Preview 6 captures show ordinary first start
+and rotation of that exact APK in the isolated emulator. No account was signed in
+and no resources were imported. The APK/source/image identities and narrower
+runtime scope are recorded in [capture provenance](screenshots/README.md).
+
 Three unmodified December 29 UGN Rust Launcher Preview 5 candidate captures show
 the installed launcher's welcome, signed-out Play and Accounts on the development
 PC. Their source is `9068477bf97914a7820d14cab21d00f8d577c3e8`; the installer and
 normal welcome/navigation checks do not establish owning-account setup/gameplay
 or clean Windows acceptance. They are labeled earlier evidence, with the source
 revision also pinned on the gallery element; they do not verify Preview 6 or
-Android. No new binary download is published by this website draft.
+Android. The Android download is independently pinned to its actual Preview 6
+release; the new Windows package remains pending.
 
 The two December 15 UGN Worlds Preview 1 images remain explicitly historical;
 they are not Preview 4 or new-candidate evidence. See [capture provenance](screenshots/README.md)

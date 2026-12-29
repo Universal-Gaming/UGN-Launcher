@@ -185,3 +185,59 @@ Android compilation is still in progress, with no final APK installation/device
 test. The cards and maintainer README now state these limits. Earlier Preview 5
 captures retain their separate, source-pinned scope. This is a copy correction,
 not a new binary or runtime pass; relevant static checks were repeated.
+
+## Android Preview 6 download and actual captures - local draft
+
+The pending-status page above was subsequently merged with the owner's new
+emblem, social artwork, SEO, visitor counter and scoped licensing, then published
+as `29fe20d5b2034abd7240f1838e989bc7b8cf1b9e`. This separate update preserves
+those changes and keeps the new Windows package pending rebuilt-package checks.
+
+Android `ugn-worlds-android-preview-6-20261229` is now a published experimental
+prerelease, separate from the historical accepted-release feed. Before linking
+it, all nine public assets were downloaded again and matched the reviewed names,
+sizes and SHA-256 values; its distribution tag resolved to `29fe20d`. Public
+unauthenticated HTTPS checks returned 200 for the APK, matching source and checksum
+file with their expected lengths. These are artifact-publication checks, not game
+acceptance. The exact APK is 324,530,888 bytes, SHA-256
+`d2c184678fa0bc25034d2773e45eb48ac969c0e9f427882eb55478288f30dbc0`.
+Its app source is `189d346c07cf6c81f95ffbaf208489f169e004e2`; native build source
+is separately `5dad6a20020405eb5f55852751ce54717560983c`.
+
+The exact signed APK installed and opened in a fresh Android API 36 x86_64 emulator
+with 16 KiB pages. Packaged native-library loading, ordinary launcher UI,
+rotation, Home/resume and Back checks passed. Two unchanged, privacy-reviewed
+portrait/landscape captures are added with their source/APK/image identities in
+[capture provenance](screenshots/README.md). No account was authenticated,
+resources imported or native game activity started. Physical ARM64 hardware,
+older Android versions, resource import, owning-profile verification and gameplay
+remain unverified. The page states the private prepared-resource ZIP requirement
+and absence of automatic mobile game-file preparation before its download.
+
+At 13:30 UTC December 29, cached isolated headless Chromium passed at 1280x900,
+1440x1000, 375x812 and 390x844. The localhost-only suite checked the actual APK,
+source and checksum hrefs; exact displayed APK hash; app/native gallery pins; both
+new decoded image dimensions and fetched SHA-256 values; earlier image identities;
+all section anchors; visible navigation bounds; eleven disclosure controls;
+server-address and selected historical-hash clipboard readback; unchanged
+Preview 4 metadata; and horizontal bounds with disclosures expanded. Thirty-two
+private page captures were saved; desktop Android gallery and mobile download
+layout were visually reviewed. No script exceptions, console errors or failed
+local assets were recorded. The local server/browser/profile were cleaned up.
+
+Static preservation checks passed: owner head/CSS, scripts and footer are
+unchanged, as are emblem/social bytes, license files, sitemap, analytics, CNAME,
+all earlier PNGs and the historical metadata. The retained metadata's checkout
+CRLF SHA-256 remains `6b507927af5e63346e4321e202945f5ea8041dc9603f0445edb049ad1694fc87`;
+its Git/LF SHA-256 remains `e850786762024df67ab06c5a78faa10bf239194939d9c569a16af9fb745d9d3a`.
+External fonts, decorative Three.js and the canonical-host license-page icon
+were intentionally denied by the local browser. This verifies fallback rendering,
+not live external resources. Website publication/live checks for this draft are
+separate. Minecraft sign-in last reached HTTP 403; review submission, UI testing
+and an experimental download do not establish approval or full game acceptance.
+
+The emulator label was corrected to Android **API 36**, rather than an Android
+OS version. At 13:32 UTC December 29 the same four-viewport suite passed again,
+with thirty-two refreshed private captures in a separate evidence directory.
+The narrow download card was visually reviewed. All prior image/link/hash,
+interaction and width checks still passed; no historical evidence was replaced.
