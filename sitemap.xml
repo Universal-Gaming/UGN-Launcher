@@ -4,7 +4,7 @@
     <loc>https://launcher.universalgaming.us/</loc>
     <lastmod>2026-12-29</lastmod>
     <image:image>
-      <image:loc>https://launcher.universalgaming.us/assets/ugn-rust-launcher-banner.svg</image:loc>
+      <image:loc>https://launcher.universalgaming.us/assets/ugn-rust-launcher-mark-v2.png</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://launcher.universalgaming.us/screenshots/ugn-rust-launcher-preview-5-play.png</image:loc>
@@ -21,5 +21,7 @@
     <image:image>
       <image:loc>https://launcher.universalgaming.us/screenshots/client-preview-1.png</image:loc>
     </image:image>
+    <image:image><image:loc>https://launcher.universalgaming.us/assets/ugn-rust-launcher-social-v2.jpg</image:loc></image:image>
   </url>
+  <url><loc>https://launcher.universalgaming.us/licenses/</loc><lastmod>2026-12-29</lastmod></url>
 </urlset>
