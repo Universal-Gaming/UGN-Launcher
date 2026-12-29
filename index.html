@@ -6,7 +6,7 @@
 <title>UGN Rust Launcher | UGN Studios</title>
 <meta name="theme-color" content="#080b17">
 <meta name="color-scheme" content="dark">
-<meta name="description" content="UGN Rust Launcher by UGN Studios. Follow the Windows development candidate, ownership requirements and release status. Earlier UGN Worlds downloads remain historical.">
+<meta name="description" content="UGN Rust Launcher experimental testing builds, Windows and Android status, genuine screenshots and known Minecraft sign-in limitations. Earlier UGN Worlds downloads remain historical.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://launcher.universalgaming.us/">
 <link rel="icon" type="image/png" href="assets/ugn-rust-launcher-icon.png">
@@ -16,7 +16,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="UGN Rust Launcher">
 <meta property="og:title" content="UGN Rust Launcher | UGN Studios">
-<meta property="og:description" content="A single UGN application in development. Microsoft/Minecraft authorization and real owning-account gameplay remain under verification. No new release is published.">
+<meta property="og:description" content="Experimental setup and launcher testing. Minecraft sign-in last returned HTTP 403; approval and gameplay remain unverified. Check actual Windows and Android download status.">
 <meta property="og:url" content="https://launcher.universalgaming.us/">
 <meta property="og:image" content="https://launcher.universalgaming.us/assets/ugn-rust-launcher-icon.png">
 <meta property="og:image:type" content="image/png">
@@ -25,7 +25,7 @@
 <meta property="og:image:alt" content="UGN Rust Launcher icon">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="UGN Rust Launcher | UGN Studios">
-<meta name="twitter:description" content="UGN Studios' Windows development candidate. Current acceptance is pending; earlier UGN Worlds downloads are historical builds.">
+<meta name="twitter:description" content="UGN Studios' experimental launcher previews. Minecraft access approval and gameplay are unverified; check actual Windows and Android download status.">
 <meta name="twitter:image" content="https://launcher.universalgaming.us/assets/ugn-rust-launcher-icon.png">
 <meta name="twitter:image:alt" content="UGN Rust Launcher icon">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"UGN Rust Launcher","url":"https://launcher.universalgaming.us/","description":"UGN Studios' Windows launcher development candidate and clearly labeled historical UGN Worlds release archive."}</script>
@@ -85,14 +85,14 @@ footer .fc{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:2rem;margin-bo
 <a class="skip-link" href="#features">Skip to content</a>
 <canvas id="gl" hidden></canvas><canvas id="gl2" aria-label="Decorative interactive voxel scene, not a capture of the application. Drag to rotate; click a block to mine it."></canvas>
 <div id="hint">Decorative scene: drag to rotate, click a block</div>
-<nav><a class="mark" href="#top">UGN <span>Rust Launcher</span></a><div id="vc" title="Total page visits, including repeat visits"><span id="visitors-fallback">Visitors: unavailable</span><img id="visitors-badge" alt="Total visitors" hidden></div><div class="links"><a href="#features">Features</a><a href="#launcher">Launcher</a><a href="#support">Help</a><a class="btn" href="#download">Release status</a></div></nav>
+<nav><a class="mark" href="#top">UGN <span>Rust Launcher</span></a><div id="vc" title="Total page visits, including repeat visits"><span id="visitors-fallback">Visitors: unavailable</span><img id="visitors-badge" alt="Total visitors" hidden></div><div class="links"><a href="#features">Features</a><a href="#launcher">Launcher</a><a href="#support">Help</a><a class="btn" href="#download">Testing builds</a></div></nav>
 <main>
 <section class="hero" id="top"><div class="box">
 <img class="brand-banner" src="assets/ugn-rust-launcher-banner.svg" width="1280" height="320" alt="UGN Rust Launcher by UGN Studios, Universal Gaming Network">
 <h1>UGN Rust Launcher</h1>
 <p class="lead">Sign in, set up the required game files and play through one UGN application built in Rust.</p>
-<p class="notice"><strong>Development candidate. No verified UGN Rust Launcher release is published.</strong> Microsoft/Minecraft access review has been submitted. Approval, first installation and gameplay with an owning account still need verification.</p>
-<div class="row"><a class="btn" href="https://github.com/Universal-Gaming/UGN-Rust-Launcher" target="_blank" rel="noopener">View UGN source</a><a class="btn ghost" href="#download">Release status</a></div>
+<p class="notice"><strong>Experimental preview for installation and launcher testing.</strong> The latest Minecraft sign-in check returned HTTP 403. Access review has been submitted, but approval and owning-account gameplay remain unverified.</p>
+<div class="row"><a class="btn" href="#download">Testing builds</a><a class="btn ghost" href="https://github.com/Universal-Gaming/UGN-Rust-Launcher" target="_blank" rel="noopener">View UGN source</a></div>
 <p class="meta">UGN Studios | Windows x64 development target | Minecraft: Java Edition ownership required</p>
 </div></section>
 <section id="features"><div class="wide">
@@ -100,9 +100,9 @@ footer .fc{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:2rem;margin-bo
 <p class="lead">The development launcher brings sign-in, game setup and Play together in UGN. A second game launcher is not part of the new workflow. Testing is still in progress.</p>
 <div class="cols">
 <div><h3>Your game account</h3><p>Use a Microsoft account that owns Minecraft: Java Edition. An optional UGN community profile does not unlock the game.</p></div>
-<div><h3>Required files in UGN</h3><p>The planned player package will download required files and manage the needed runtime for you. Players should not need to build Rust or install Visual Studio.</p></div>
+<div><h3>Required files in UGN</h3><p>The planned Windows player package will download required files and manage the needed runtime for you. Players should not need to build Rust or install Visual Studio.</p></div>
 <div><h3>Keep your data separate</h3><p>Settings and worlds are private local data. Use disposable worlds and backups when testing a development build.</p></div>
-<div><h3>Release testing</h3><p>First setup and Play with an owning account, plus installer and portable checks on a clean Windows PC, must pass before a new public testing release.</p></div>
+<div><h3>Experimental previews</h3><p>Help test installation and the launcher interface. Owning-account setup and Play, plus clean Windows checks, remain required before a fully verified release.</p></div>
 </div></div></section>
 <section id="launcher"><div class="wide">
 <h2>The development launcher</h2>
@@ -119,11 +119,11 @@ footer .fc{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:2rem;margin-bo
 <div><h3>About</h3><p>Version, project and retained license information.</p></div>
 </div>
 <p class="notice">UGN has submitted its Microsoft/Minecraft access review; approval is still unverified. Successful sign-in, first setup and Play with an owning account also remain to be checked. Never share passwords or private account files with support.</p>
-<p><a href="#candidate-screenshots">See current candidate captures</a></p>
+<p><a href="#candidate-screenshots">See earlier launcher captures</a></p>
 </div></section>
-<section id="candidate-screenshots"><div class="wide">
-<h2>UGN Rust Launcher Preview 5 candidate</h2>
-<p class="lead">Genuine December 29, 2026 captures from the installed Windows candidate on the development PC. The installer reached Launch, the welcome completed and Play and Accounts opened. Owning-account sign-in, game-file setup, gameplay and clean Windows testing remain unverified. This candidate is not published.</p>
+<section id="candidate-screenshots" data-source-revision="9068477bf97914a7820d14cab21d00f8d577c3e8"><div class="wide">
+<h2>Earlier Preview 5 launcher captures</h2>
+<p class="lead">Genuine December 29, 2026 captures from the installed Windows Preview 5 candidate on the development PC. The welcome, Play and Accounts opened. These earlier images do not verify a newer build or Android. Owning-account sign-in, game-file setup, gameplay and clean Windows testing remain unverified.</p>
 <div class="screenshots">
 <figure><a href="screenshots/ugn-rust-launcher-preview-5-play.png"><img src="screenshots/ugn-rust-launcher-preview-5-play.png" width="1196" height="768" loading="lazy" decoding="async" alt="UGN Rust Launcher Preview 5 candidate Play page, signed out with game installation awaiting sign-in."></a><figcaption>Play after the installed launcher's first welcome. No game account is connected; required-file installation is awaiting sign-in.</figcaption></figure>
 <figure><a href="screenshots/ugn-rust-launcher-preview-5-welcome.png"><img src="screenshots/ugn-rust-launcher-preview-5-welcome.png" width="1196" height="768" loading="lazy" decoding="async" alt="UGN Rust Launcher Preview 5 candidate first-start appearance welcome."></a><figcaption>The actual first-start appearance welcome, before Continue.</figcaption></figure>
@@ -144,17 +144,18 @@ footer .fc{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:2rem;margin-bo
 <p>Check the <a href="https://www.universalgaming.us/" target="_blank" rel="noopener">UGN website</a> or community for current server versions and availability.</p>
 </div></section>
 <section id="download"><div class="wide">
-<h2>Release status</h2>
-<p class="lead"><strong>UGN Rust Launcher is not published.</strong> There is no current installer, portable ZIP or Android APK offered here under the new name.</p>
-<p>UGN has submitted its Microsoft/Minecraft access review; approval remains unverified. Before a new download is offered, an account that owns Minecraft: Java Edition must successfully complete first setup and Play, and the installer and portable package must pass checks on a clean Windows PC. The planned player package will set up required files and the runtime automatically, without a Rust build.</p>
+<h2>Experimental testing builds</h2>
+<p class="lead">For installation and launcher-interface feedback. These are development previews, not a fully verified game release.</p>
+<p class="notice" id="testing-limitations"><strong>Minecraft sign-in is not verified: the latest check ended with HTTP 403.</strong> UGN has submitted its Microsoft/Minecraft access review; approval remains unconfirmed. Owning-account game-file setup and Play have not passed. A Microsoft account owning Minecraft: Java Edition is still required.</p>
+<div class="dl">
+<div class="panel" id="windows-preview"><h3>Windows x64 testing preview</h3><p id="windows-testing-status"><strong>Download publication pending.</strong> The Windows installer is being rebuilt to fix a failure with long installation paths. Checks of the rebuilt package are pending.</p><p>The Windows preview is unsigned. Clean Windows testing and authenticated gameplay remain unverified.</p><p>The player package is intended to handle required files and the runtime automatically after game access is verified. No Rust build or Visual Studio installation should be needed.</p></div>
+<div class="panel" id="android-release"><h3>Android testing preview</h3><p id="android-release-status"><strong>No APK download is available.</strong> Compilation is in progress; APK installation and device checks are pending.</p><p>The current Android port requires importing a privately prepared resource ZIP. It does not download and prepare game files automatically.</p><p>Android startup, touch controls, sign-in and gameplay remain unverified.</p><p><a id="android-port-report" href="https://github.com/Universal-Gaming/UGN-Worlds/blob/bc71cb6d40a50dfc771f8c91b190cedaab5922f6/docs/ugn-android-port-status.md" target="_blank" rel="noopener">Historical Android port report</a></p></div>
+</div>
 <div class="row"><a class="btn ghost" href="https://github.com/Universal-Gaming/UGN-Rust-Launcher" target="_blank" rel="noopener">Development source</a><a class="btn ghost" href="https://github.com/Universal-Gaming/UGN-Launcher/releases" target="_blank" rel="noopener">Historical release archive</a></div>
 <h3 id="historical-download" style="margin-top:2rem">Historical UGN Worlds Preview 4</h3>
 <p>This previously published Windows build remains available for historical reference. It uses the earlier setup flow and is not the new single-application candidate. Keep backups and consult that version's release notes and source. Earlier behavior does not establish new-build account, installation or gameplay acceptance.</p>
-<div class="dl">
 <div class="panel"><h3>Historical Windows x64 installer</h3><p>UGN Worlds Preview 4, an unsigned older development build.</p><a class="btn" id="windows-download" href="https://github.com/Universal-Gaming/UGN-Launcher/releases/download/ugn-worlds-preview-4-20261215/UGN-Worlds-Setup-Windows-x64.exe">Download historical Preview 4</a><dl class="release-details"><dt>Version</dt><dd>0.1.0-preview.4</dd><dt>File</dt><dd>UGN-Worlds-Setup-Windows-x64.exe</dd><dt>Size</dt><dd id="windows-download-size">313.9 MiB (329,130,266 bytes)</dd></dl><details><summary>Verify this historical download</summary><p>Compare the downloaded installer with its exact published SHA-256.</p><code class="download-hash" id="windows-download-sha256">ed930a7d4cf8bb983596a696be1e81b251f40c7c69e26985844b597648628f22</code><p><a href="downloads/windows.json">Historical release metadata</a> | <a href="https://github.com/Universal-Gaming/UGN-Launcher/releases/tag/ugn-worlds-preview-4-20261215" target="_blank" rel="noopener">Preview 4 release notes</a></p><p><a id="windows-source-download" href="https://github.com/Universal-Gaming/UGN-Launcher/releases/download/ugn-worlds-preview-4-20261215/UGN-Worlds-Source-bc71cb6d40.zip">Historical source ZIP</a> | <a id="windows-source-browse" href="https://github.com/Universal-Gaming/UGN-Worlds/tree/bc71cb6d40a50dfc771f8c91b190cedaab5922f6" target="_blank" rel="noopener">Exact historical source revision</a></p></details></div>
-<div class="panel" id="android-release"><h3>Android development</h3><p id="android-release-status">Experimental source work exists; no tested APK is offered.</p><p>Android startup, sign-in, game setup, touch controls and gameplay still need testing.</p><p><a id="android-port-report" href="https://github.com/Universal-Gaming/UGN-Worlds/blob/bc71cb6d40a50dfc771f8c91b190cedaab5922f6/docs/ugn-android-port-status.md" target="_blank" rel="noopener">Historical Android port report</a></p></div>
-</div>
-<p class="download-notes">The metadata above intentionally remains Preview 4 until an exact new release is accepted and published. A newer website design does not upgrade the older installer's verification, authentication or preservation guarantees.</p>
+<p class="download-notes">The launcher's accepted-release metadata remains the historical Preview 4 record. An experimental testing download will not imply completed game acceptance or upgrade the older installer's guarantees.</p>
 </div></section>
 <section id="requirements"><div class="wide">
 <h2>Before you test</h2>
@@ -163,22 +164,22 @@ footer .fc{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:2rem;margin-bo
 <tr><th scope="row">Platform</th><td>64-bit Windows PC. Earlier checks used Windows 11; a minimum Windows release has not been established for this candidate.</td></tr>
 <tr><th scope="row">Game account</th><td>A Microsoft account that owns Minecraft: Java Edition. An optional UGN community profile does not replace this.</td></tr>
 <tr><th scope="row">Graphics</th><td>A compatible GPU and current driver are required. Minimum GPU, memory, disk and performance specifications have not been established.</td></tr>
-<tr><th scope="row">First setup</th><td>Internet is required for initial sign-in and missing game files. The planned player package will handle required files and the runtime automatically. Players should not need Rust or Visual Studio.</td></tr>
+<tr><th scope="row">First setup</th><td>Internet is required for initial sign-in and missing game files. The planned Windows player package will handle required files and the runtime automatically. Players should not need Rust or Visual Studio.</td></tr>
 <tr><th scope="row">Verification</th><td>First sign-in, setup and Play with an owning account, plus clean Windows installer and portable tests, are still pending.</td></tr>
 </tbody></table>
 </div></section>
 <section id="support"><div class="wide">
 <h2>Help and verification</h2>
-<details><summary>Which download is on this page?</summary><p>Only the explicitly historical UGN Worlds Preview 4 installer is linked. UGN Rust Launcher has no published verified release yet. Follow the exact version's release notes rather than applying current development instructions to an older build.</p></details>
+<details><summary>Which download should I use?</summary><p>The testing-build cards show what is actually available for each platform. New Windows publication is pending and there is no APK yet. The existing UGN Worlds Preview 4 download is explicitly historical. Follow the exact version's instructions, and check its known limitations before installing.</p></details>
 <details><summary>How do I verify Preview 4?</summary><p>Download through its versioned release link, then compare the file hash with the historical card and unchanged metadata:</p><code class="support-code">Get-FileHash .\UGN-Worlds-Setup-Windows-x64.exe -Algorithm SHA256</code><p>A checksum detects changed bytes; it is not a publisher signature or a gameplay acceptance result.</p></details>
-<details><summary>Why is game sign-in still under verification?</summary><p>UGN has submitted its Microsoft/Minecraft access review, but submission is not approval. Sign-in and gameplay with an owning account still need successful testing. No Minecraft approval or successful game session is claimed. Players should not need to register an application. Technical progress and release checks are recorded in the <a href="https://github.com/Universal-Gaming/UGN-Rust-Launcher" target="_blank" rel="noopener">UGN source documentation</a>.</p></details>
+<details><summary>Why can't I count on Minecraft sign-in yet?</summary><p>The latest sign-in check reached Minecraft Services but ended with HTTP 403 before a verified owning profile. Its specific cause was not retained; this does not prove review rejection or lack of game ownership. UGN's access review was submitted, but submission is not approval. Testing previews do not promise playable Minecraft yet. Players do not need to register an application. See the <a href="https://github.com/Universal-Gaming/UGN-Rust-Launcher" target="_blank" rel="noopener">UGN source documentation</a> for technical progress.</p></details>
 <details><summary>Does an optional UGN profile unlock the game?</summary><p>No. You need a Microsoft account that owns Minecraft: Java Edition. An optional UGN community profile does not replace game ownership or Microsoft sign-in.</p></details>
 <details><summary>What about runtime errors or a crash?</summary><p>Keep the exact version, file checksum, error and relevant launcher/game logs. Retain backups before testing. Do not download random DLL files or share credentials, tokens, private account stores or worlds in an issue. Use the matching release's instructions and <a href="https://github.com/Universal-Gaming/UGN-Rust-Launcher/issues" target="_blank" rel="noopener">UGN issue tracker</a>.</p></details>
 </div></section>
 <section id="changelog"><div class="wide">
 <h2>Development and release history</h2>
 <div class="modes">
-<div><b>UGN Rust Launcher</b><span>Single-application development candidate. Owning-account setup and Play, plus clean Windows package checks, remain pending; no download is announced.</span></div>
+<div><b>UGN Rust Launcher</b><span>Experimental single-application previews for setup and launcher feedback. Windows download publication and a verified Android package are pending. Minecraft sign-in last returned HTTP 403; full game acceptance remains unverified.</span></div>
 <div><b>UGN Worlds Preview 4</b><span>Historical published build. <a href="https://github.com/Universal-Gaming/UGN-Launcher/releases/tag/ugn-worlds-preview-4-20261215" target="_blank" rel="noopener">Its release notes</a> describe that version.</span></div>
 <div><b>Earlier UGN Worlds</b><span>Preserved development history and genuine Preview 1 captures. Their results do not verify the renamed candidate.</span></div>
 </div></div></section>
@@ -186,8 +187,8 @@ footer .fc{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:2rem;margin-bo
 <h2>Questions</h2>
 <details><summary>Is this an official Minecraft product?</summary><p>No. UGN Rust Launcher is developed by UGN Studios and is not approved by, made by or affiliated with Mojang or Microsoft. Minecraft remains its owners' property.</p></details>
 <details><summary>Are all Java mods and servers compatible?</summary><p>No. Full mod and server compatibility or matching performance has not been established for this development candidate. Check supported versions and keep backups before testing with disposable worlds.</p></details>
-<details><summary>Will there be an Android download?</summary><p>Only after an actual Android build and its startup, input, resource and account/gameplay checks pass. No placeholder or unverified APK is provided.</p></details>
-<details><summary>How will updates be announced?</summary><p>Through the official release archive after verification. The current metadata is the historical Preview 4 record. A future release must provide matching installer/portable files, source, hashes and real acceptance evidence before its link replaces that record.</p></details>
+<details><summary>Will there be an Android download?</summary><p>A real APK is being investigated. A testing download will be linked only after its build and startup/device checks, with exact source, hashes and honest limits. None is available yet. Android gameplay and game-service access remain unverified.</p></details>
+<details><summary>How will updates be announced?</summary><p>Experimental testing links will identify their exact version, source, checksums and limitations. The launcher's accepted-release metadata remains the historical Preview 4 record until the separate release checks pass; a testing preview will not be presented as a fully accepted update.</p></details>
 </div></section>
 <section id="community"><div class="box">
 <h2>UGN community</h2>
@@ -196,7 +197,7 @@ footer .fc{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:2rem;margin-bo
 </div></section>
 </main>
 <footer><div class="fc"><div><a class="mark" href="#top" style="display:inline-block">UGN <span>Rust Launcher</span></a><p>Developed by UGN Studios.</p></div>
-<div><h3>Project</h3><a href="#features">Features</a><a href="#launcher">Launcher</a><a href="#download">Release status</a><a href="https://github.com/Universal-Gaming/UGN-Rust-Launcher" target="_blank" rel="noopener">UGN source repository</a></div>
+<div><h3>Project</h3><a href="#features">Features</a><a href="#launcher">Launcher</a><a href="#download">Testing builds</a><a href="https://github.com/Universal-Gaming/UGN-Rust-Launcher" target="_blank" rel="noopener">UGN source repository</a></div>
 <div><h3>Testing</h3><a href="#requirements">Requirements</a><a href="#screenshots">Historical captures</a><a href="#support">Help and verification</a><a href="https://github.com/Universal-Gaming/UGN-Rust-Launcher/issues" target="_blank" rel="noopener">Report an issue</a></div>
 <div><h3>Community</h3><a href="#servers">Server address</a><a href="#changelog">Release history</a><a href="https://www.universalgaming.us/" target="_blank" rel="noopener">UGN website</a></div></div>
 <small>UGN Rust Launcher is developed by UGN Studios from <a href="https://github.com/horizon-rust/horizon" target="_blank" rel="noopener" style="display:inline">Horizon</a>. Original authors' copyrights, LGPL-3.0-or-later, earlier MIT grants and third-party notices remain applicable in the matching source and package. Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft. Copyright 2026 Universal Gaming Network.</small></footer>

@@ -8,11 +8,28 @@ There is no build step.
 
 ## Current and historical releases
 
-UGN Rust Launcher is an unpublished development candidate. Its public Microsoft
-registration is configured and AppID Review was submitted, but submission is not
-approval. Real Minecraft authorization, owning-account installation, native Play
-and clean Windows acceptance remain unverified. Current product copy must not
-reuse older gameplay or installer evidence as a new release pass.
+UGN Rust Launcher is preparing experimental previews for installation and launcher
+interface testing. Its own Microsoft registration is configured and AppID Review
+was submitted, but submission is not approval. The latest actual sign-in check
+ended at Minecraft Services HTTP 403 before a verified owning profile; its specific
+cause was not retained. Real game authorization, owning-account resource setup,
+gameplay and clean Windows acceptance remain unverified.
+
+The current page draft has separate Windows and Android testing cards. The
+Windows installer is being rebuilt after a long-installation-path failure;
+rebuilt-package checks are pending and no new download is linked. Android is
+still compiling; APK installation/device checks are pending and no APK is linked. Do not invent
+an APK, hash or download URL, or turn a planned file into a disabled download
+button. Add actual release links only after the owner supplies and verifies the
+exact uploaded files, tag, source revision, sizes and hashes.
+
+Windows and Android use separate experimental prereleases in the distribution
+repository: the Windows `ugn-worlds-preview-6-*` and Android
+`ugn-worlds-android-preview-6-*` tag families. These are release-planning patterns,
+not existing assets or download URLs. Keep each platform's exact source, hashes
+and test evidence separate when the owner supplies its actual published tag.
+Android currently requires a private prepared-resource ZIP import; it does not
+automatically provision game files, and supported Android gameplay is unverified.
 
 The only installer offered by this page is explicitly **Historical UGN Worlds
 Preview 4**, version `0.1.0-preview.4`. Keep its actual filename, size, SHA-256,
@@ -20,12 +37,14 @@ release and source links synchronized with the unchanged `downloads/windows.json
 Do not rename that artifact or change its source revision to the new product.
 Its earlier separate-launcher/setup flow is historical, not the new player workflow.
 
-A new release needs the exact verified installer and portable files, matching
-committed source, hashes, publisher configuration, owner enforcement and real
-acceptance evidence. Upload and verify the exact release assets before adding
-new download links or changing metadata. Never use placeholder files, hashes,
-buttons, approval claims or incomplete/private-PC archives. This site change
-alone does not publish an application or complete acceptance.
+An owner-authorized experimental prerelease must clearly disclose the blocked
+game sign-in before its download controls, unsigned/development-host scope and
+remaining device/gameplay checks. Its binaries/source/hashes must be genuine and
+verified. It is not a fully accepted release and does not set
+`publication_ready: true`. Keep experimental links separate from historical
+downloads and the accepted-release updater metadata; changing that metadata is a
+separate owner-controlled gate. A fully verified release still needs all real
+manual acceptance checks. Never claim approval or reuse old gameplay evidence.
 
 ## Product boundaries
 
@@ -52,7 +71,9 @@ Three unmodified December 29 UGN Rust Launcher Preview 5 candidate captures show
 the installed launcher's welcome, signed-out Play and Accounts on the development
 PC. Their source is `9068477bf97914a7820d14cab21d00f8d577c3e8`; the installer and
 normal welcome/navigation checks do not establish owning-account setup/gameplay
-or clean Windows acceptance. The application remains unpublished.
+or clean Windows acceptance. They are labeled earlier evidence, with the source
+revision also pinned on the gallery element; they do not verify Preview 6 or
+Android. No new binary download is published by this website draft.
 
 The two December 15 UGN Worlds Preview 1 images remain explicitly historical;
 they are not Preview 4 or new-candidate evidence. See [capture provenance](screenshots/README.md)

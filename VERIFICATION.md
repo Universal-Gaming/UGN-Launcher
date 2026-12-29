@@ -120,3 +120,68 @@ Only localhost was allowed. External fonts and the decorative Three.js library
 were intentionally blocked, preserving the same fallback-layout scope as earlier
 checks. No external page, authentication, new application acceptance or live
 deployment was tested for this gallery update.
+
+## Experimental testing-download draft - unpublished
+
+The candidate gallery revision above was published as website commit
+`012c80c184846c908cbe737353bd0bf789884d12`; its [exact Pages run](https://github.com/Universal-Gaming/UGN-Launcher/actions/runs/52502284764)
+completed successfully. Read-only live checks matched its homepage, all three
+candidate PNGs and retained assets to committed bytes. Preview 4 metadata
+remained the same exact Git/LF bytes and hash recorded above.
+
+The current separate draft prepares experimental installation/interface testing
+downloads as requested by the owner. The latest actual Minecraft sign-in check
+ended with HTTP 403 before a verified owning profile; its specific cause was not
+retained. Review submission is not approval. Game-file acquisition, gameplay and
+clean-device acceptance remain unverified. This is not a fully accepted release.
+
+The page now places that limitation before distinct Windows/Android testing
+cards. Windows download publication is pending; Android has no verified APK.
+Neither card invents a URL, hash or download button. Only the unchanged historical
+Preview 4 artifact is currently linked. Genuine candidate/historical captures,
+legal credits, all JavaScript, CNAME, workflows, analytics and accepted-release
+metadata are preserved. Actual experimental asset links will be inserted only
+after owner-supplied publication evidence.
+
+Static checks passed for local assets/anchors and unique IDs; all script blocks,
+legal credits, both genuine screenshot galleries, the historical installer card
+and exact Preview 4 metadata bytes are unchanged. At 11:25 UTC December 29, the
+cached isolated Chromium suite passed at 1280x900, 1440x1000, 375x812 and 390x844.
+It verified that the HTTP 403/review warning precedes both platform cards, each
+pending state is explicit, no new Windows/APK or disabled download link exists,
+and all prior image/hash, navigation, disclosure, clipboard and expanded-width
+checks still pass. There were no script exceptions, console errors or failed
+local assets. Twenty private page captures were saved; desktop/mobile download
+sections and the narrow hero were visually reviewed.
+
+Only localhost was allowed; external fonts and decorative Three.js were blocked.
+The browser/server were stopped and the temporary profile removed. These are
+pending-card/fallback-layout results, not a new binary, Android, authentication,
+download-link or deployment verification. No public files were published by this
+review, and accepted-release metadata was not changed.
+
+Before the owner's status-page publication, Android's private prepared-resource
+ZIP import requirement was made explicit; Windows automatic setup language now
+names Windows. The Preview 5 gallery is labeled earlier evidence and pins
+`9068477bf97914a7820d14cab21d00f8d577c3e8` on its element, with unchanged PNGs.
+Separate Windows/Android prerelease tag families are documented only as planning
+patterns in the maintainer README, not as asset links.
+
+At 12:10 UTC December 29, the same four-viewport localhost-only suite passed
+again, including the Android manual-import/no-automatic-setup text, earlier
+gallery/source pin and all existing image/hash, interaction and width checks.
+Twenty refreshed private page captures were saved; the desktop download cards
+and mobile earlier-gallery rendering were visually reviewed. No script/console
+errors or failed local assets were found. The browser/server/profile were
+cleaned up. This final draft still offers no new Windows/APK link and changes no
+accepted-release metadata; binary/device/authentication acceptance is not
+implied by publishing the status page.
+
+Latest status correction before publication: the initial Preview 6 Windows GUI
+test found an inventory failure with long installation paths. The installer is
+being rebuilt from the corrected source; checks of that rebuilt package remain
+pending. The Windows card no longer implies the current package has passed.
+Android compilation is still in progress, with no final APK installation/device
+test. The cards and maintainer README now state these limits. Earlier Preview 5
+captures retain their separate, source-pinned scope. This is a copy correction,
+not a new binary or runtime pass; relevant static checks were repeated.
