@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>UGN Worlds — UGN’s Official Minecraft Launcher</title>
+<title>UGN Worlds — Native Rust Client by UGN Studios</title>
 
 <meta name="theme-color" content="#080b17">
 
@@ -33,6 +33,7 @@ main{position:relative;z-index:1;pointer-events:none}
 section{padding:7rem 6vw}
 .hero{min-height:100vh;display:flex;align-items:center;padding-top:8rem}
 .box,.wide{pointer-events:auto}.box{max-width:600px}.wide{max-width:860px}
+main .box,main .wide{background:rgba(8,11,23,.88);padding:1.6rem;border-radius:14px;border:1px solid var(--bd)}
 h1,h2,h3{font-family:"Barlow Semi Condensed",Barlow,sans-serif;font-weight:700;margin:0;letter-spacing:-.01em;line-height:1.05}
 h1{font-size:clamp(3rem,7.5vw,5.6rem)}h2{font-size:clamp(2rem,4vw,3rem);margin-bottom:1rem}h3{font-size:1.25rem;margin-bottom:.4rem;line-height:1.2}
 p{margin:.6rem 0;color:var(--mu)}.lead{font-size:1.2rem;color:#c9cfeb;max-width:34em}
@@ -45,6 +46,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 .row{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem}.meta{margin-top:1.4rem;font-size:.9rem}
 .panel{background:var(--sf);border:1px solid var(--bd);border-radius:12px;padding:1.5rem;backdrop-filter:blur(12px)}
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.6rem;margin-top:2rem}.cols>div{border-left:2px solid var(--vi);padding-left:1rem}.cols p{margin:0}
+.screenshots{display:grid;gap:1.5rem;margin-top:1.5rem}.screenshots figure{margin:0;min-width:0}.screenshots img{display:block;width:100%;height:auto;border:1px solid var(--bd);border-radius:10px;background:var(--bg)}.screenshots figcaption{font-size:.9rem;line-height:1.5;margin-top:.65rem;color:var(--mu)}.wide a:not(.btn){color:var(--cy)}.requirements{width:100%;border-collapse:collapse;margin:1.2rem 0;font-size:.95rem}.requirements th,.requirements td{text-align:left;vertical-align:top;border-bottom:1px solid var(--bd);padding:.7rem .5rem;overflow-wrap:anywhere}.requirements th{width:28%;font-weight:600}.requirements td{color:var(--mu)}.support-code{display:block;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--cy);background:var(--bg);padding:.8rem;border-radius:8px;font:400 .85rem/1.7 ui-monospace,Consolas,monospace}.skip-link{position:fixed;left:1rem;top:-5rem;z-index:10;background:var(--bg);color:var(--cy);padding:.7rem 1rem}.skip-link:focus{top:1rem}
 .win{display:grid;grid-template-columns:170px 1fr;background:rgba(10,13,30,.94);border:1px solid var(--bd);border-radius:12px;overflow:hidden;margin-top:1.6rem}
 .side{padding:1rem;border-right:1px solid var(--bd);background:rgba(255,255,255,.02)}.side .mark{display:block;margin-bottom:1.2rem;font-size:.55rem;line-height:1.7}
 .tabs{display:flex;flex-direction:column;gap:.2rem}.tab{font:500 .95rem Barlow,sans-serif;text-align:left;color:var(--mu);background:none;border:0;border-radius:6px;padding:.5rem .7rem;cursor:pointer}.tab[aria-selected=true]{color:#fff;background:rgba(124,92,240,.25)}
@@ -72,19 +74,20 @@ footer .fc{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:2rem;margin-bo
   <link rel="canonical" href="https://launcher.universalgaming.us/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="UGN Worlds">
-  <meta property="og:title" content="UGN Worlds — UGN’s Official Minecraft Launcher">
+  <meta property="og:title" content="UGN Worlds — Native Rust Client by UGN Studios">
   <meta property="og:description" content="Discover the Universal Gaming Network Minecraft launcher. Explore community projects, learn about UGN Worlds development and find the latest preview.">
   <meta property="og:url" content="https://launcher.universalgaming.us/">
   <meta property="og:image" content="https://launcher.universalgaming.us/ChatGPT_Image_Dec_15_2026_01_58_32_AM.png">
   <meta property="og:image:alt" content="UGN Worlds logo">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="UGN Worlds — UGN’s Official Minecraft Launcher">
+  <meta name="twitter:title" content="UGN Worlds — Native Rust Client by UGN Studios">
   <meta name="twitter:description" content="Discover the Universal Gaming Network Minecraft launcher. Explore community projects, learn about UGN Worlds development and find the latest preview.">
   <meta name="twitter:image" content="https://launcher.universalgaming.us/ChatGPT_Image_Dec_15_2026_01_58_32_AM.png">
   <meta name="twitter:image:alt" content="UGN Worlds logo">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"UGN Worlds","url":"https://launcher.universalgaming.us/","description":"Discover the Universal Gaming Network Minecraft launcher. Explore community projects, learn about UGN Worlds development and find the latest preview."}</script>
 </head>
 <body>
+<a class="skip-link" href="#features">Skip to content</a>
 <canvas id="gl" hidden></canvas><canvas id="gl2" aria-label="Interactive 3D floating island world. Click blocks to mine them, drag to spin."></canvas>
 <div id="hint">Drag to rotate. Click a block to mine it.</div>
 <div id="toast" role="status"></div>
@@ -93,25 +96,32 @@ footer .fc{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:2rem;margin-bo
 <main>
 <section class="hero" id="top"><div class="box">
 <h1>UGN Worlds Launcher</h1>
-<p class="lead" style="margin-top:1.4rem">Your next world starts here. Install and manage UGN Worlds, UGN Studios’ from-scratch Rust rewrite of Minecraft 26.3, and jump straight onto Universal Gaming Network.</p>
+<p class="lead" style="margin-top:1.4rem">Your next world starts here. Install and manage UGN Worlds, the UGN Studios launcher and native Rust client built on Horizon, and explore Universal Gaming Network.</p>
 <div class="row"><a class="btn" href="#download">Download</a><a class="btn ghost" href="https://discord.gg/nqyDzzQUwm" target="_blank" rel="noopener">Join the Discord</a></div>
 <p class="meta">Launcher Preview 4 · v0.1.0-preview.4 · Minecraft Java Edition 26.3</p>
 </div></section>
 <section id="features"><div class="wide">
 <h2>The Minecraft you know, on a new engine</h2>
-<p class="lead">UGN Worlds is a ground-up Rust rewrite of Minecraft 26.3. Compatibility with existing worlds and servers is a development goal.</p>
+<p class="lead">UGN Worlds builds on Horizon’s native Rust implementation of Minecraft-compatible gameplay. This Windows development preview targets Minecraft: Java Edition 26.3. Complete compatibility with existing worlds, servers and mods remains a development goal.</p>
 <div class="cols">
-<div><h3>Vanilla gameplay</h3><p>Survival, creative and hardcore in every dimension, with the same terrain, mobs, villagers and redstone.</p></div>
-<div><h3>Your worlds stay yours</h3><p>Saves live in a separate game folder, so installing or updating a build never touches them.</p></div>
+<div><h3>Explore and build</h3><p>Survival, creative, crafting and save/reload have recorded Windows checks. Broader gameplay and long-session compatibility still need testing.</p></div>
+<div><h3>Your worlds stay yours</h3><p>Saves live separately from program files. Keep a backup before testing a preview or opening an existing world.</p></div>
 <div><h3>Servers built in</h3><p>Save servers in the launcher and connect to Universal Gaming Network in a couple of clicks.</p></div>
 <div><h3>Bring your own copy</h3><p>UGN Worlds ships no Minecraft files. You need your own copy of Minecraft: Java Edition.</p></div>
 </div></div></section>
 <section id="launcher"><div class="wide">
 <h2>A launcher that stays out of the way</h2>
-<p class="lead">Home, Library, Mods, Servers and Settings in one window. Click through to see what each does.</p>
+<p class="lead">Home, Library, Mods, Servers and Settings in one window. Explore the feature guide below.</p>
 <div class="win"><div class="side"><span class="mark">UGN<br><span>Worlds</span></span><div class="tabs" role="tablist" id="tabs"></div></div>
 <div><div class="bar"><span id="wt">Home</span><b>Local preview</b></div><div class="body" id="wb" role="tabpanel"></div></div></div>
 </div></section>
+<section id="screenshots"><div class="wide">
+<h2>Inside the actual app</h2>
+<p class="lead">Real Windows application captures from the December 15 development checks. These show the earlier Preview 1 interface; they are not captures of the current Preview 4 installer.</p>
+<div class="screenshots">
+<figure><a href="screenshots/launcher-preview-1.png"><img src="screenshots/launcher-preview-1.png" width="1196" height="768" loading="lazy" decoding="async" alt="UGN Worlds native Windows launcher with cosmic artwork, installation navigation, and an account setup required message."></a><figcaption>Native launcher, captured at 1196 × 768. The historical account-setup state shown here predates the separate compatibility setup in later previews.</figcaption></figure>
+<figure><a href="screenshots/client-preview-1.png"><img src="screenshots/client-preview-1.png" width="1280" height="720" loading="lazy" decoding="async" alt="UGN Worlds native client title screen showing Singleplayer, Multiplayer, Settings and Resource Packs beside a floating voxel island."></a><figcaption>Native client title screen, captured at 1280 × 720. The launcher and client use the same UGN Studios artwork and visual identity.</figcaption></figure>
+</div></div></section>
 <section id="servers"><div class="wide">
 <h2>Play on Universal Gaming Network</h2>
 <p class="lead">Universal SMP is currently playable. Other listed modes are planned. Java and Bedrock players share the Universal SMP world.</p>
@@ -137,10 +147,39 @@ footer .fc{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:2rem;margin-bo
 <div class="download-notes"><p id="existing-users-update"><b>Already using Preview 3 or earlier?</b> Install Preview 4 once to enable the new update notices. Personal worlds and sign-in data stay separate from program updates.</p><p><b>Unsigned development preview.</b> This build is still being tested. The installer includes UGN program files. Compatible resources are detected and reused from your own installation; missing resources are obtained privately during setup. Original game folders, worlds and account data stay in place.</p><p>UGN Microsoft sign-in identifies your UGN profile. The separate compatibility account handles game ownership and online play. Finding files does not sign you in or grant ownership. Credentials and personal worlds are never included in the download.</p></div>
 <div class="row"><a class="btn ghost" href="https://github.com/Universal-Gaming/UGN-Worlds" target="_blank" rel="noopener">View the repository</a><a class="btn ghost" href="https://www.universalgaming.us/" target="_blank" rel="noopener">Official Site</a></div>
 </div></section>
+<section id="requirements"><div class="wide">
+<h2>Before you install</h2>
+<p class="lead">Windows x64 is the public preview target. Rust, Cargo and Visual Studio are not required for players. Android has no verified download.</p>
+<table class="requirements"><tbody>
+<tr><th scope="row">Platform</th><td>64-bit Windows PC. Windows 11 was used for recorded testing; a minimum Windows release has not been independently established.</td></tr>
+<tr><th scope="row">Account</th><td>A Microsoft account that owns Minecraft: Java Edition. UGN profile sign-in is separate from the compatibility provider’s game ownership check.</td></tr>
+<tr><th scope="row">Graphics</th><td>A current graphics driver with a supported Vulkan, DirectX 12 or OpenGL backend. Recorded local gameplay used an NVIDIA RTX 4060 Laptop GPU; this is a tested device, not a minimum requirement.</td></tr>
+<tr><th scope="row">Memory and storage</th><td>The installer is approximately 314 MiB. Allow additional space for program files, private game resources, caches and saves. Minimum RAM and disk-space requirements are still being measured.</td></tr>
+<tr><th scope="row">First-run downloads</th><td>Internet is required for sign-in and any missing licensed resources. Setup provisions managed Java for preparation; the game itself is native Rust. The bundled Microsoft Visual C++ prerequisite can request administrator approval if needed.</td></tr>
+</tbody></table>
+<p>Preview 4 is an unsigned development build. Its recorded checks do not replace a clean-PC test, a fresh player’s sign-in or a complete multiplayer playthrough. See the <a href="https://github.com/Universal-Gaming/UGN-Worlds/blob/bc71cb6d40a50dfc771f8c91b190cedaab5922f6/docs/ugn-launcher-update-verification.md" target="_blank" rel="noopener">version-specific verification record</a>.</p>
+</div></section>
+<section id="support"><div class="wide">
+<h2>Installation help</h2>
+<details><summary>How do I verify the installer?</summary><p>Download only through the versioned release link above. In PowerShell, run this in the download folder and compare the SHA-256 with the download card:</p><code class="support-code">Get-FileHash -Algorithm SHA256 -LiteralPath '.\UGN-Worlds-Setup-Windows-x64.exe'</code><p>If the values differ, delete that download and download the file again before running it.</p></details>
+<details><summary>Windows reports a missing VCRUNTIME DLL</summary><p>Run the Microsoft Visual C++ prerequisite included with setup, then retry the launcher. If approval is required, Windows shows the Microsoft installer’s prompt. Avoid downloading individual DLLs from third-party sites. Report the exact message if setup cannot complete.</p></details>
+<details><summary>The launcher cannot find the game or its files</summary><p>Install the complete Windows package. A launcher-only executable is insufficient. Use <b>Detect game files</b> or <b>Browse game folder…</b> to select your own compatible Minecraft: Java Edition 26.3 or prepared UGN installation, then complete the normal ownership-gated setup. Do not copy another player’s account cache or prepared resources.</p></details>
+<details><summary>Sign-in succeeds but multiplayer is unavailable</summary><p>UGN profile identity does not verify Minecraft ownership. Complete the compatibility provider’s account setup with your own owning account. <b>Play local preview</b> intentionally disables multiplayer; use <b>Play UGN Worlds</b> after online setup for the normal title screen.</p></details>
+<details><summary>A download or update fails</summary><p>Check your connection and available disk space, then retry setup or choose <b>Check for updates</b>. Save and quit the game and close the launcher before rerunning the complete installer. Preserve your separate game folder and account data; deleting saves or credentials is not a repair step.</p></details>
+<details><summary>The game crashes or a server does not work</summary><p>Update your graphics driver, retain the launcher/game logs and note the exact preview version, action, error and server version. Older protocol adapters and Java mods do not imply full compatibility. Remove access tokens, account identifiers and personal paths before sharing logs publicly.</p><p><a href="https://github.com/Universal-Gaming/UGN-Worlds/issues" target="_blank" rel="noopener">Report a reproducible bug</a> or <a href="https://discord.gg/nqyDzzQUwm" target="_blank" rel="noopener">ask the community</a>. Never post passwords, device codes or tokens.</p></details>
+</div></section>
+<section id="changelog"><div class="wide">
+<h2>Preview updates</h2>
+<div class="modes">
+<div><b>Preview 4</b><span>Startup update checks, retry and deferred update notices. <a href="https://github.com/Universal-Gaming/UGN-Launcher/releases/tag/ugn-worlds-preview-4-20261215" target="_blank" rel="noopener">Release notes</a></span></div>
+<div><b>Preview 3</b><span>Detection and verified reuse of compatible local game files. <a href="https://github.com/Universal-Gaming/UGN-Launcher/releases/tag/ugn-worlds-preview-3-20261215" target="_blank" rel="noopener">Release notes</a></span></div>
+<div><b>Preview 2</b><span>Complete Windows installer and normal authenticated Multiplayer entry. <a href="https://github.com/Universal-Gaming/UGN-Launcher/releases/tag/ugn-worlds-preview-2-20261215" target="_blank" rel="noopener">Release notes</a></span></div>
+</div><p>All listed releases are development previews. Android’s first candidate was withdrawn after a startup failure; corrected native builds and gameplay must pass before an APK is offered. <a href="https://github.com/Universal-Gaming/UGN-Worlds/blob/4da1ecc430d93f30a4be4392efcdaabfe3ea1300/docs/ugn-android-port-status.md" target="_blank" rel="noopener">Current Android findings</a>.</p>
+</div></section>
 <section id="faq"><div class="wide">
 <h2>Questions</h2>
 <details><summary>Do I need to own Minecraft?</summary><p>Yes. UGN Worlds ships no Minecraft files, so you need your own copy of Minecraft: Java Edition.</p></details>
-<details><summary>Will my worlds be safe?</summary><p>Worlds live in a separate game folder, so installing or updating a UGN Worlds build doesn’t touch them.</p></details>
+<details><summary>Will my worlds be safe?</summary><p>Program updates keep worlds in a separate game folder. Keep a backup before testing a preview or opening an existing world, since gameplay compatibility is still being tested.</p></details>
 <details><summary>Will it find my existing game files?</summary><p>The launcher checks supported UGN and Minecraft: Java Edition 26.3 locations automatically. Use <b>Detect game files</b> to rescan or <b>Browse game folder…</b> for another location. Compatible prepared resources are reused, and incomplete installations need only missing or damaged files repaired. Source folders, worlds and account data remain unchanged. File detection does not replace compatibility sign-in or ownership checks.</p></details>
 <details><summary>Can I join servers?</summary><p>Use <b>Join UGN server</b> in the launcher to connect to play.universalgaming.us through the compatibility account. Server compatibility remains in development. <b>Play local preview</b> deliberately starts a single-player session with multiplayer unavailable.</p></details>
 <details><summary>Why does Microsoft sign-in not unlock multiplayer?</summary><p>Your UGN Microsoft profile and the compatibility game account serve different purposes. Online play requires the compatibility provider’s normal account and ownership checks. Complete that sign-in when the launcher asks.</p></details>
@@ -155,10 +194,10 @@ footer .fc{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:2rem;margin-bo
 </div></section>
 </main>
 <footer><div class="fc"><div><a class="mark" href="#top" style="display:inline-block">UGN <span>Worlds</span></a><p>A UGN Studios project.</p></div>
-<div><h3>Product</h3><a href="#features">Features</a><a href="#launcher">Launcher</a><a href="#download">Download</a></div>
+<div><h3>Product</h3><a href="#features">Features</a><a href="#screenshots">Screenshots</a><a href="#download">Download</a><a href="#requirements">Requirements</a></div>
 <div><h3>Community</h3><a href="https://discord.gg/nqyDzzQUwm" target="_blank" rel="noopener">Discord</a><a href="https://discord.gg/h5YPnGNJCQ" target="_blank" rel="noopener">UGN Studios</a><a href="#servers">Servers</a></div>
-<div><h3>Project</h3><a href="https://github.com/Universal-Gaming/UGN-Worlds" target="_blank" rel="noopener">Repository</a><a href="https://www.universalgaming.us/" target="_blank" rel="noopener">Official Site</a></div></div>
-<small>UGN Worlds is not an official Minecraft product and is not made by or affiliated with Mojang or Microsoft. © 2026 Universal Gaming Network.</small></footer>
+<div><h3>Project</h3><a href="https://github.com/Universal-Gaming/UGN-Worlds" target="_blank" rel="noopener">Repository</a><a href="#support">Installation help</a><a href="#changelog">Changelog</a><a href="https://www.universalgaming.us/" target="_blank" rel="noopener">Official Site</a></div></div>
+<small>UGN Worlds is developed by UGN Studios from <a href="https://github.com/horizon-rust/horizon" target="_blank" rel="noopener" style="display:inline">Horizon</a>. Horizon authors’ LGPL-3.0-or-later, earlier MIT grants and third-party notices remain applicable; see the source and notices included with each build. UGN Worlds is not an official Minecraft product and is not made by or affiliated with Mojang or Microsoft. © 2026 Universal Gaming Network.</small></footer>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
@@ -182,7 +221,7 @@ save();ui();
 window.UGN={reduce:reduce,award:function(){S.shards++;S.mined++;save();ui();if(S.mined===10)toast('Ten blocks mined','10 blocks today. Join the Discord and show your builds.');document.getElementById('hint').style.opacity=0;}};
 /* ---------- launcher tour ---------- */
 var T={Home:'<p><b>Choose how to play.</b> Windows development preview</p><p><b>Play UGN Worlds</b> opens the normal title for Singleplayer and Multiplayer. <b>Join UGN server</b> connects directly to the network.</p><p>The launcher detects compatible files already on your PC. Use <b>Detect game files</b> or <b>Browse game folder…</b> to choose another location.</p><p><b>Play local preview</b> starts a separate single-player test session.</p>',
-Library:'<p><b>Versions</b></p><p>The UGN Worlds client that came with your preview. Worlds live in a separate game folder.</p><p><span class="ok">●</span> UGN Worlds – Preview 1 · Latest · In use</p><p>Use <i>Import a game build</i> to add a newer package.</p>',
+Library:'<p><b>Versions</b></p><p>The UGN Worlds client that came with your preview. Worlds live in a separate game folder.</p><p>This feature guide shows no live account or installation state. Use the full Windows installer to update your preview.</p>',
 Mods:'<p><b>Mods</b></p><p>Manage the mods installed for your UGN Worlds installation, then jump back to Home to play.</p>',
 Servers:'<p><b>Servers</b></p><p>Saved servers live here. Add <i>play.universalgaming.us</i> to join Universal Gaming Network.</p>',
 Settings:'<p><b>Settings</b></p><p>UGN Microsoft sign-in manages your UGN profile. The separate compatibility account handles game ownership and online sessions.</p><p>Existing compatible game files are detected automatically. You can rescan with <b>Detect game files</b> or select a custom location with <b>Browse game folder…</b>. Detection does not sign you in or grant ownership.</p><p>The launcher checks for updates at startup. It shows <b>Up to date</b> or offers <b>Update launcher</b>. Choose <b>Not now</b> to keep playing, or <b>Check for updates</b> to check again.</p>'};
@@ -190,7 +229,7 @@ var tabs=document.getElementById('tabs');
 Object.keys(T).forEach(function(k,i){var b=document.createElement('button');b.className='tab';b.role='tab';b.textContent=k;b.setAttribute('aria-selected',i===0);
  b.onclick=function(){[].forEach.call(tabs.children,function(c){c.setAttribute('aria-selected',c===b)});document.getElementById('wt').textContent=k;document.getElementById('wb').innerHTML=T[k];};tabs.appendChild(b);});
 document.getElementById('wb').innerHTML=T.Home;
-var sp2=['Rebuilt in Rust!','Mine some blocks!','Made by UGN Studios!','Plays on any world!','Also on the network!'];document.getElementById('splash').textContent=sp2[Math.floor(Math.random()*sp2.length)];
+var sp2=['Rebuilt in Rust!','Mine some blocks!','Made by UGN Studios!','Explore new worlds!','Also on the network!'];document.getElementById('splash').textContent=sp2[Math.floor(Math.random()*sp2.length)];
 document.getElementById('copy').onclick=async function(){var b=this;try{await navigator.clipboard.writeText('play.universalgaming.us');b.textContent='Copied';}catch(e){b.textContent='Select address to copy';}setTimeout(function(){b.textContent='Copy address'},1800);};
 })();
 </script>

@@ -1,7 +1,7 @@
 # UGN-Launcher
 
 Official UGN Worlds launcher website. The static site is served from `index.html`
-at <https://universal-gaming.github.io/UGN-Launcher/>. No build step is required.
+at <https://launcher.universalgaming.us/>. No build step is required.
 
 The Windows download points to a versioned installer attached to a release in
 this repository. `downloads/windows.json` records the actual installer filename,
@@ -46,3 +46,20 @@ The Android port is in progress. No tested APK or matching Android release is
 available. Keep its card clear about that status and link the exact source
 revision's port report. Publish an Android download only after its native build,
 account flow, private resource preparation, controls and gameplay are tested.
+
+The Screenshots section contains unmodified, visually reviewed Windows captures
+from the December 15 Preview 1 checks. Their historical version and signed-out
+account state are labeled; they must not be presented as Preview 4 captures.
+See [capture provenance](screenshots/README.md). The browser feature guide is
+illustrative and never reports a live installation or account state.
+
+The Requirements and Installation help sections distinguish tested hardware
+from unestablished minimum specifications. Keep the Horizon foundation and its
+retained LGPL/MIT/third-party attribution visible when changing product copy.
+New site content does not upgrade an existing preview's verification status.
+
+For local review, serve this directory with `python -m http.server 8080`, then
+open `http://localhost:8080/`. Check desktop and narrow mobile layouts, both
+screenshots, section anchors, tab controls, server-address copying, all download
+metadata and the absence of console errors. Do not update a download URL until
+the exact matching release asset exists and its digest and size are verified.
