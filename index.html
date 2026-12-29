@@ -3,32 +3,36 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>UGN Rust Launcher | UGN Studios</title>
+<title>UGN Rust Launcher | Universal Gaming Network</title>
 <meta name="theme-color" content="#080b17">
 <meta name="color-scheme" content="dark">
-<meta name="description" content="UGN Rust Launcher experimental testing builds, Windows and Android status, genuine screenshots and known Minecraft sign-in limitations. Earlier UGN Worlds downloads remain historical.">
+<meta name="description" content="The official Universal Gaming Network launcher by UGN Studios. Explore the Windows development candidate, Minecraft account requirements and release status.">
 <meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="UGN Studios">
 <link rel="canonical" href="https://launcher.universalgaming.us/">
-<link rel="icon" type="image/png" href="assets/ugn-rust-launcher-icon.png">
-<link rel="apple-touch-icon" href="assets/ugn-rust-launcher-icon.png">
+<link rel="icon" type="image/png" href="assets/ugn-rust-launcher-mark-v2.png">
+<link rel="apple-touch-icon" href="assets/ugn-rust-launcher-mark-v2.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@600;700&display=swap">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="UGN Rust Launcher">
+<meta property="og:site_name" content="Universal Gaming Network">
 <meta property="og:title" content="UGN Rust Launcher | UGN Studios">
-<meta property="og:description" content="Experimental setup and launcher testing. Minecraft sign-in last returned HTTP 403; approval and gameplay remain unverified. Check actual Windows and Android download status.">
+<meta property="og:locale" content="en_US">
+<meta property="og:description" content="The official Universal Gaming Network launcher by UGN Studios. Discover the Windows development preview, screenshots and release updates.">
 <meta property="og:url" content="https://launcher.universalgaming.us/">
-<meta property="og:image" content="https://launcher.universalgaming.us/assets/ugn-rust-launcher-icon.png">
-<meta property="og:image:type" content="image/png">
-<meta property="og:image:width" content="256">
-<meta property="og:image:height" content="256">
-<meta property="og:image:alt" content="UGN Rust Launcher icon">
+<meta property="og:image" content="https://launcher.universalgaming.us/assets/ugn-rust-launcher-social-v2.jpg">
+<meta property="og:image:secure_url" content="https://launcher.universalgaming.us/assets/ugn-rust-launcher-social-v2.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="768">
+<meta property="og:image:height" content="768">
+<meta property="og:image:alt" content="UGN Studios cosmic silver UGN launcher emblem">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="UGN Rust Launcher | UGN Studios">
-<meta name="twitter:description" content="UGN Studios' experimental launcher previews. Minecraft access approval and gameplay are unverified; check actual Windows and Android download status.">
-<meta name="twitter:image" content="https://launcher.universalgaming.us/assets/ugn-rust-launcher-icon.png">
-<meta name="twitter:image:alt" content="UGN Rust Launcher icon">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"UGN Rust Launcher","url":"https://launcher.universalgaming.us/","description":"UGN Studios' Windows launcher development candidate and clearly labeled historical UGN Worlds release archive."}</script>
+<meta name="twitter:description" content="The official Universal Gaming Network launcher by UGN Studios. Discover the Windows development preview, screenshots and release updates.">
+<meta name="twitter:image" content="https://launcher.universalgaming.us/assets/ugn-rust-launcher-social-v2.jpg">
+<meta name="twitter:image:alt" content="UGN Studios cosmic launcher emblem">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://launcher.universalgaming.us/#publisher","name":"UGN Studios","url":"https://www.universalgaming.us/","logo":{"@type":"ImageObject","url":"https://launcher.universalgaming.us/assets/ugn-rust-launcher-mark-v2.png","width":256,"height":256},"parentOrganization":{"@type":"Organization","name":"Universal Gaming Network","url":"https://www.universalgaming.us/"}},{"@type":"WebSite","@id":"https://launcher.universalgaming.us/#website","name":"UGN Rust Launcher","alternateName":"UGN Launcher","url":"https://launcher.universalgaming.us/","description":"The official Universal Gaming Network launcher by UGN Studios. Explore the Windows development candidate, Minecraft account requirements and release status.","publisher":{"@id":"https://launcher.universalgaming.us/#publisher"},"inLanguage":"en"},{"@type":"WebPage","@id":"https://launcher.universalgaming.us/#webpage","url":"https://launcher.universalgaming.us/","name":"UGN Rust Launcher | Universal Gaming Network","description":"The official Universal Gaming Network launcher by UGN Studios. Explore the Windows development candidate, Minecraft account requirements and release status.","isPartOf":{"@id":"https://launcher.universalgaming.us/#website"},"publisher":{"@id":"https://launcher.universalgaming.us/#publisher"},"inLanguage":"en","primaryImageOfPage":{"@type":"ImageObject","url":"https://launcher.universalgaming.us/assets/ugn-rust-launcher-social-v2.jpg","width":768,"height":768,"caption":"UGN Studios launcher emblem","creditText":"UGN Studios","license":"https://launcher.universalgaming.us/licenses/"}}]}</script>
 <style>
 :root{--bg:#080b17;--sf:rgba(13,17,36,.8);--bd:rgba(255,255,255,.1);--tx:#e9ecfa;--mu:#9aa3c7;--vi:#7c5cf0;--cy:#3fd6ee;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 html{scroll-behavior:smooth;scroll-padding-top:calc(76px + env(safe-area-inset-top,0px));background:var(--bg)}
@@ -79,20 +83,50 @@ footer .fc{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:2rem;margin-bo
 .notice{border-left:3px solid var(--cy);padding-left:1rem;margin:1.2rem 0}.notice strong{color:var(--tx)}
 .destinations{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;margin-top:1.4rem}.destinations>div{min-width:0;padding:1rem;border:1px solid var(--bd);border-radius:8px;background:var(--sf)}.destinations p{font-size:.95rem;margin:.4rem 0 0}
 @media(max-width:600px){#vc{display:none}nav{gap:.8rem}nav .mark{font-size:1rem}.hero h1{font-size:clamp(2.4rem,11vw,3.6rem)}.release-details{grid-template-columns:1fr}.addr code{font-size:.9rem;overflow-wrap:anywhere;max-width:100%}}
+
+/* Official UGN header and responsive visitor counter. */
+nav{gap:1.25rem}
+nav .mark{display:inline-flex;align-items:center;gap:.65rem;min-width:0;text-shadow:none;letter-spacing:0;flex-shrink:0}
+nav .mark img{display:block;border-radius:9px;flex-shrink:0;object-fit:contain}
+nav .brand-label{display:flex;flex-direction:column;gap:.22rem;color:var(--tx);font-size:1rem;text-shadow:none}
+nav .brand-label strong{font-weight:700;white-space:nowrap}
+nav .brand-label small{font-size:.72rem;letter-spacing:.04em;color:var(--mu);font-weight:600}
+#vc{min-width:106px;min-height:30px;gap:.35rem;padding:.25rem .55rem;border:1px solid rgba(124,92,240,.38);border-radius:8px;background:#11182b;color:#c9cfeb;font-variant-numeric:tabular-nums}
+#vc img{height:20px;width:auto;border-radius:3px}
+#vc [hidden]{display:none!important}
+@media(max-width:900px){nav{gap:.7rem}nav .brand-label{font-size:.9rem}nav .brand-label small{font-size:.67rem}}
+@media(max-width:600px){
+html{scroll-padding-top:calc(128px + env(safe-area-inset-top,0px))}
+nav{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:.8rem;row-gap:.45rem;padding:calc(.65rem + env(safe-area-inset-top,0px)) 5vw .65rem}
+nav .mark{grid-row:1;grid-column:1;gap:.5rem;flex-shrink:1}
+nav .mark img{width:32px;height:32px}
+nav .brand-label strong{white-space:normal}
+nav .links{grid-row:1;grid-column:2;margin:0}
+nav .btn{font-size:.83rem;padding:.5rem .68rem;white-space:nowrap}
+#vc{display:flex;grid-row:2;grid-column:1/-1;justify-self:start;min-height:27px;font-size:.75rem}
+}
+
+.brand-lockup{display:flex;align-items:center;gap:1.1rem;padding:.85rem 1rem;margin:0 0 1.5rem;background:linear-gradient(115deg,rgba(16,26,54,.98),rgba(34,20,62,.96));border:1px solid rgba(123,92,240,.32);border-radius:13px;box-shadow:inset 0 1px 0 rgba(255,255,255,.05)}
+.brand-lockup img{width:clamp(72px,8vw,112px);height:auto;aspect-ratio:1;display:block;border:1px solid rgba(63,214,238,.27);border-radius:12px;flex-shrink:0}
+.brand-lockup strong{display:block;font:700 clamp(1.12rem,2.1vw,1.65rem)/1.15 Barlow,system-ui,sans-serif;color:#f7f7ff}
+.brand-lockup span{display:block;color:var(--mu);font-size:.85rem;line-height:1.4;margin-top:.45rem}
+footer .license-summary{display:flex;flex-wrap:wrap;align-items:center;gap:.7rem 1rem;margin:0 0 1rem;padding:1rem 0;border-top:1px solid var(--bd);border-bottom:1px solid var(--bd)}
+footer .license-summary a{display:inline;color:var(--cy)}
+@media(max-width:600px){.brand-lockup{gap:.65rem;padding:.75rem}.brand-lockup img{width:68px}.brand-lockup span{font-size:.72rem}.brand-lockup strong{font-size:1.05rem}}
 </style>
 </head>
 <body>
-<a class="skip-link" href="#features">Skip to content</a>
+<a class="skip-link" href="#main-content">Skip to content</a>
 <canvas id="gl" hidden></canvas><canvas id="gl2" aria-label="Decorative interactive voxel scene, not a capture of the application. Drag to rotate; click a block to mine it."></canvas>
 <div id="hint">Decorative scene: drag to rotate, click a block</div>
-<nav><a class="mark" href="#top">UGN <span>Rust Launcher</span></a><div id="vc" title="Total page visits, including repeat visits"><span id="visitors-fallback">Visitors: unavailable</span><img id="visitors-badge" alt="Total visitors" hidden></div><div class="links"><a href="#features">Features</a><a href="#launcher">Launcher</a><a href="#support">Help</a><a class="btn" href="#download">Testing builds</a></div></nav>
-<main>
+<nav aria-label="Main navigation"><a class="mark" href="#top" aria-label="UGN Rust Launcher home"><img src="assets/ugn-rust-launcher-mark-v2.png" width="40" height="40" alt="UGN Studios launcher icon"><span class="brand-label"><strong>UGN Rust Launcher</strong><small>UGN Studios</small></span></a><div id="vc" title="Total page visits, including repeat visits"><span id="visitors-fallback" role="status">Visitors: loading…</span><img id="visitors-badge" alt="Visitors (total page visits, including repeat visits)" height="20" hidden></div><div class="links"><a href="#features">Features</a><a href="#candidate-screenshots">Screenshots</a><a href="#support">Help</a><a class="btn" href="#download">Testing builds</a></div></nav>
+<main id="main-content">
 <section class="hero" id="top"><div class="box">
-<img class="brand-banner" src="assets/ugn-rust-launcher-banner.svg" width="1280" height="320" alt="UGN Rust Launcher by UGN Studios, Universal Gaming Network">
+<div class="brand-lockup"><img src="assets/ugn-rust-launcher-mark-v2.png" width="112" height="112" alt="UGN Studios cosmic launcher emblem"><div><strong>UGN Rust Launcher</strong><span>UGN Studios · Universal Gaming Network</span></div></div>
 <h1>UGN Rust Launcher</h1>
-<p class="lead">Sign in, set up the required game files and play through one UGN application built in Rust.</p>
+<p class="lead">The official launcher of Universal Gaming Network, developed by UGN Studios. Designed to bring Minecraft: Java Edition sign-in, game setup and Play together in one Rust-based application.</p>
 <p class="notice"><strong>Experimental preview for installation and launcher testing.</strong> The latest Minecraft sign-in check returned HTTP 403. Access review has been submitted, but approval and owning-account gameplay remain unverified.</p>
-<div class="row"><a class="btn" href="#download">Testing builds</a><a class="btn ghost" href="https://github.com/Universal-Gaming/UGN-Rust-Launcher" target="_blank" rel="noopener">View UGN source</a></div>
+<div class="row"><a class="btn" href="#download">Testing builds</a><a class="btn ghost" href="#candidate-screenshots">See the launcher</a><a class="btn ghost" href="https://github.com/Universal-Gaming/UGN-Rust-Launcher" target="_blank" rel="noopener">View source</a></div>
 <p class="meta">UGN Studios | Windows x64 development target | Minecraft: Java Edition ownership required</p>
 </div></section>
 <section id="features"><div class="wide">
@@ -185,7 +219,7 @@ footer .fc{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:2rem;margin-bo
 </div></div></section>
 <section id="faq"><div class="wide">
 <h2>Questions</h2>
-<details><summary>Is this an official Minecraft product?</summary><p>No. UGN Rust Launcher is developed by UGN Studios and is not approved by, made by or affiliated with Mojang or Microsoft. Minecraft remains its owners' property.</p></details>
+<details><summary>Is this an official Minecraft product?</summary><p>No. It is the official launcher of Universal Gaming Network, developed by UGN Studios independently. It is not approved by, made by or affiliated with Mojang or Microsoft. Minecraft remains its owners' property.</p></details>
 <details><summary>Are all Java mods and servers compatible?</summary><p>No. Full mod and server compatibility or matching performance has not been established for this development candidate. Check supported versions and keep backups before testing with disposable worlds.</p></details>
 <details><summary>Will there be an Android download?</summary><p>A real APK is being investigated. A testing download will be linked only after its build and startup/device checks, with exact source, hashes and honest limits. None is available yet. Android gameplay and game-service access remain unverified.</p></details>
 <details><summary>How will updates be announced?</summary><p>Experimental testing links will identify their exact version, source, checksums and limitations. The launcher's accepted-release metadata remains the historical Preview 4 record until the separate release checks pass; a testing preview will not be presented as a fully accepted update.</p></details>
@@ -196,11 +230,11 @@ footer .fc{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:2rem;margin-bo
 <div class="row"><a class="btn" href="https://discord.gg/nqyDzzQUwm" target="_blank" rel="noopener">Community Discord</a><a class="btn ghost" href="https://discord.gg/h5YPnGNJCQ" target="_blank" rel="noopener">UGN Studios</a><a class="btn ghost" href="https://www.universalgaming.us/" target="_blank" rel="noopener">UGN website</a></div>
 </div></section>
 </main>
-<footer><div class="fc"><div><a class="mark" href="#top" style="display:inline-block">UGN <span>Rust Launcher</span></a><p>Developed by UGN Studios.</p></div>
-<div><h3>Project</h3><a href="#features">Features</a><a href="#launcher">Launcher</a><a href="#download">Testing builds</a><a href="https://github.com/Universal-Gaming/UGN-Rust-Launcher" target="_blank" rel="noopener">UGN source repository</a></div>
-<div><h3>Testing</h3><a href="#requirements">Requirements</a><a href="#screenshots">Historical captures</a><a href="#support">Help and verification</a><a href="https://github.com/Universal-Gaming/UGN-Rust-Launcher/issues" target="_blank" rel="noopener">Report an issue</a></div>
-<div><h3>Community</h3><a href="#servers">Server address</a><a href="#changelog">Release history</a><a href="https://www.universalgaming.us/" target="_blank" rel="noopener">UGN website</a></div></div>
-<small>UGN Rust Launcher is developed by UGN Studios from <a href="https://github.com/horizon-rust/horizon" target="_blank" rel="noopener" style="display:inline">Horizon</a>. Original authors' copyrights, LGPL-3.0-or-later, earlier MIT grants and third-party notices remain applicable in the matching source and package. Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft. Copyright 2026 Universal Gaming Network.</small></footer>
+<footer><div class="fc"><div><a class="mark" href="#top" style="display:inline-block">UGN <span>Rust Launcher</span></a><p>The official launcher of Universal Gaming Network. Developed by UGN Studios.</p></div>
+<div><h3>Project</h3><a href="#features">Features</a><a href="#launcher">Launcher</a><a href="#download">Release status</a><a href="https://github.com/Universal-Gaming/UGN-Rust-Launcher" target="_blank" rel="noopener">UGN source repository</a></div>
+<div><h3>Testing</h3><a href="#requirements">Requirements</a><a href="#candidate-screenshots">Launcher screenshots</a><a href="#screenshots">Historical captures</a><a href="#support">Help and verification</a><a href="https://github.com/Universal-Gaming/UGN-Rust-Launcher/issues" target="_blank" rel="noopener">Report an issue</a></div>
+<div><h3>Community</h3><a href="#servers">Server address</a><a href="#changelog">Release history</a><a href="licenses/">Licenses &amp; credits</a><a href="https://www.universalgaming.us/" target="_blank" rel="noopener">UGN website</a></div></div>
+<div class="license-summary"><strong>Licenses &amp; credits</strong><a href="licenses/">UGN Studios license</a><a href="licenses/#horizon">Horizon attribution</a><a href="https://github.com/Universal-Gaming/UGN-Rust-Launcher/blob/ugn-rust-launcher/THIRD_PARTY_NOTICES.md" target="_blank" rel="noopener">Third-party notices</a></div><small>&copy; 2026 Universal Gaming Network (UGN Studios) for UGN-owned branding and original content, to the extent protectable. UGN Rust Launcher is developed independently from <a href="https://github.com/horizon-rust/horizon" target="_blank" rel="noopener" style="display:inline">Horizon</a>. Upstream and derivative code, earlier MIT grants, and other third-party components retain their applicable license terms. Not an official Minecraft product; not approved by or affiliated with Mojang or Microsoft.</small></footer>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
 (function(){
@@ -314,10 +348,15 @@ loop();
 <script>
 (function(){
 const badge=document.getElementById('visitors-badge'),fallback=document.getElementById('visitors-fallback');
-if(location.protocol!=='https:'||location.hostname!=='universal-gaming.github.io'||!location.pathname.startsWith('/UGN-Launcher/'))return;
-badge.onload=()=>{badge.hidden=false;fallback.hidden=true};
-badge.onerror=()=>{badge.hidden=true;fallback.hidden=false};
-badge.src='https://hits.sh/universal-gaming.github.io/UGN-Launcher.svg?view=total&style=flat-square&label=Visitors%3A&color=080b17&labelColor=080b17';
+const official=location.protocol==='https:'&&location.hostname==='launcher.universalgaming.us';
+const legacy=location.protocol==='https:'&&location.hostname==='universal-gaming.github.io'&&location.pathname.startsWith('/UGN-Launcher/');
+const unavailable=()=>{badge.hidden=true;fallback.hidden=false;fallback.textContent='Visitors: unavailable';};
+if(!official&&!legacy){unavailable();return;}
+const timeout=setTimeout(unavailable,10000);
+badge.onload=()=>{clearTimeout(timeout);badge.hidden=false;fallback.hidden=true;};
+badge.onerror=()=>{clearTimeout(timeout);unavailable();};
+// Keep the original service key to preserve the existing visit total after the custom-domain migration.
+badge.src='https://hits.sh/universal-gaming.github.io/UGN-Launcher.svg?view=total&style=flat-square&label=Visitors&color=4b367f&labelColor=141c32';
 })();
 </script>
 <script defer src="./analytics.js"></script></body>

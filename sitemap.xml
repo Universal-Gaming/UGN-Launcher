@@ -1,4 +1,27 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://launcher.universalgaming.us/</loc></url>
+<?xml version='1.0' encoding='UTF-8'?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://launcher.universalgaming.us/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://launcher.universalgaming.us/assets/ugn-rust-launcher-mark-v2.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://launcher.universalgaming.us/screenshots/ugn-rust-launcher-preview-5-play.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://launcher.universalgaming.us/screenshots/ugn-rust-launcher-preview-5-welcome.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://launcher.universalgaming.us/screenshots/ugn-rust-launcher-preview-5-accounts.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://launcher.universalgaming.us/screenshots/launcher-preview-1.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://launcher.universalgaming.us/screenshots/client-preview-1.png</image:loc>
+    </image:image>
+    <image:image><image:loc>https://launcher.universalgaming.us/assets/ugn-rust-launcher-social-v2.jpg</image:loc></image:image>
+  </url>
+  <url><loc>https://launcher.universalgaming.us/licenses/</loc><lastmod>2026-12-29</lastmod></url>
 </urlset>

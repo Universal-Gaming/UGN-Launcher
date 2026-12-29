@@ -63,9 +63,14 @@ new-client game session. Android has no verified APK.
 
 ## Images and attribution
 
-`assets/ugn-rust-launcher-banner.svg` and `assets/ugn-rust-launcher-icon.png` are
-exact copies of the reviewed UGN source assets. Historical artwork is retained
-without being used as current branding.
+The versioned `assets/ugn-rust-launcher-mark-v2.png` and
+`assets/ugn-rust-launcher-social-v2.jpg` are the new original website emblem and
+matching social card, generated for UGN Studios. The same mark is used for the
+header, hero lockup, favicon, apple-touch icon and link preview. Earlier
+`assets/ugn-rust-launcher-banner.svg` and `assets/ugn-rust-launcher-icon.png`
+remain as historical source-matched artwork; this website presentation does not
+claim that previously published or candidate application binaries use the new
+mark.
 
 Three unmodified December 29 UGN Rust Launcher Preview 5 candidate captures show
 the installed launcher's welcome, signed-out Play and Accounts on the development
@@ -84,6 +89,15 @@ or add mockups.
 Preserve Horizon authors' copyrights, LGPL-3.0-or-later, earlier MIT grants and
 third-party notices with corresponding source and packages. Product branding
 does not replace those license obligations or imply Mojang/Microsoft affiliation.
+
+## Licensing & credits
+
+[UGN Studios licensing and Horizon attribution](https://launcher.universalgaming.us/licenses/)
+are published alongside the website. [UGN-MDAL 1.0](licenses/UGN-MDAL.txt) is
+reproduced from the UGN Studios license file for designated UGN-owned website
+branding, original artwork and documentation only, to the extent legally
+protectable. It does not impose restrictions on LGPL, historical MIT, or other
+third-party licensed code or assets. See [the matching application source](https://github.com/Universal-Gaming/UGN-Rust-Launcher) for its actual application licenses and notices.
 
 ## Verification and publication
 
