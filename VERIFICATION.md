@@ -26,7 +26,7 @@ completed successfully. This file records local review, not deployment of the
 new content. Publishing and a subsequent live check remain separate steps.
 
 
-## UGN Rust Launcher branding draft - unpublished
+## UGN Rust Launcher branding review - December 28, 2026
 
 The earlier dated review above applies to its original UGN Worlds website
 revision. It does not verify this changed page or the new application candidate.
@@ -74,3 +74,49 @@ December 29, the same four-viewport local browser suite passed again and saved
 sixteen refreshed private captures. The mobile release card, desktop hero and
 mobile help were visually reviewed. No functional or historical-metadata change
 was made; the same external-resource and application-acceptance limits apply.
+
+## Preview 5 candidate captures - unpublished gallery draft
+
+The preceding branding revision was subsequently published as website commit
+`36fd385bdd0f2724490798f2b8c4f4b5698fb85a`. Its [Pages deployment](https://github.com/Universal-Gaming/UGN-Launcher/actions/runs/52472006085)
+succeeded and read-only HTTP checks matched its exact committed homepage,
+banner/icon, historical PNGs and metadata. The live LF-byte metadata hash was
+`e850786762024df67ab06c5a78faa10bf239194939d9c569a16af9fb745d9d3a`,
+identical to the previous website commit's metadata; the retained Windows CRLF
+checkout hash is `6b507927af5e63346e4321e202945f5ea8041dc9603f0445edb049ad1694fc87`.
+
+This separate draft adds three unchanged genuine images from the installed
+Preview 5 candidate built from `9068477bf97914a7820d14cab21d00f8d577c3e8`.
+The source GUI report matches that candidate's installer hash. The actual
+development-host wizard completed Install, Done and Launch; its unseeded welcome
+completed Continue, then Play and Accounts opened. No device authentication was
+started. All three captures were visually reviewed and copied without alteration.
+Their states, dimensions, executable/image hashes and private evidence location
+are recorded in [capture provenance](screenshots/README.md).
+
+The new gallery does not establish owning-account sign-in, game-file installation,
+gameplay or clean Windows acceptance. The application remains unpublished,
+`publication_ready` is false and review submission is not approval. Historical
+Preview 1 images and Preview 4 download metadata/links are retained. Navigation,
+FAQs, CNAME, workflows and analytics are unchanged. This gallery has not been
+published. Its local results follow.
+
+Static checks passed for all local assets/anchors, unique IDs, exact image bytes
+and retained historical hashes. The existing navigation, both FAQ sections,
+download section and every script block match the preceding deployed page;
+the Preview 4 metadata retains its exact Windows checkout bytes.
+
+At 10:30 UTC December 29, cached isolated headless Chromium passed the local
+suite at 1280x900, 1440x1000, 375x812 and 390x844. All three candidate images
+decoded at 1196x768 and browser-fetched SHA-256 values matched their original
+captures. Local images, ten internal targets, the nine source destinations,
+ten FAQ/disclosure controls, clipboard/address and selected hash copying,
+metadata and horizontal bounds including expanded disclosures passed. There
+were no script exceptions, console errors or failed local assets. Twenty page
+captures were saved privately; the new gallery was visually reviewed on desktop
+and both mobile widths. The browser/profile/server were cleaned up.
+
+Only localhost was allowed. External fonts and the decorative Three.js library
+were intentionally blocked, preserving the same fallback-layout scope as earlier
+checks. No external page, authentication, new application acceptance or live
+deployment was tested for this gallery update.

@@ -1,9 +1,12 @@
 # Genuine application captures
 
-These PNG files are unchanged application-window/renderer captures retained by
-the UGN Worlds development checks on December 15, 2026. They are not interface
-mockups. They show Preview 1 and are explicitly labeled historical on the site.
-They do not establish the behavior of the historical Preview 4 build or the renamed UGN Rust Launcher candidate.
+These files are unchanged application-window/renderer captures, not interface
+mockups. Current candidate and historical captures have separate scopes below.
+
+## Historical UGN Worlds Preview 1
+
+The December 15, 2026 captures show Preview 1 and are explicitly historical on
+the site. They do not establish the behavior of Preview 4 or UGN Rust Launcher.
 
 | File | Capture | SHA-256 |
 | --- | --- | --- |
@@ -20,15 +23,38 @@ credentials before copying. No account is connected in the launcher image.
 UGN Studios artwork retains its existing provenance and ownership; Horizon's
 code and third-party components retain their original licenses and notices.
 
-## UGN Rust Launcher captures
+## UGN Rust Launcher Preview 5 candidate
 
-No new-candidate GUI image has been added by the website branding draft. Its
-current brand banner/icon are artwork, not application captures. Retain these
-Preview 1 files and their labels when new images become available.
+These genuine December 29, 2026 images show the installed `0.1.0-preview.5`
+candidate on the development Windows PC. The actual installer completed Install,
+Done and Launch; the ordinary first-start welcome then completed Continue,
+followed by Play and Accounts. No forced page or precompleted onboarding was used.
+The application window was captured on a private desktop, without switching the
+user's desktop. The images were reviewed for private paths, accounts and tokens;
+no authentication was started.
 
-New screenshots must come from the actual final production binary and include
-the capture date, source/build revision, executable SHA-256, image SHA-256,
-dimensions and tested page/state. Review them for private accounts, paths and
-credentials. A welcome or signed-out page does not establish authenticated
-installation, ownership, gameplay or clean Windows acceptance. Never use a mock
-screen, relabel an earlier capture, or present a forced route as complete setup.
+| File | State and dimensions | SHA-256 |
+| --- | --- | --- |
+| `ugn-rust-launcher-preview-5-play.png` | Signed-out Play after Continue, 1196 x 768 | `e4015403dfae0b261083184fd922528357834538be09f0082ecec5a1e44da8e7` |
+| `ugn-rust-launcher-preview-5-welcome.png` | Actual first-start appearance welcome before Continue, 1196 x 768 | `a0b7ecb4c3796ac971b33007e21cff3a8eee0d0de61d3adb24954fb269b5e54e` |
+| `ugn-rust-launcher-preview-5-accounts.png` | Accounts before starting Microsoft sign-in, 1196 x 768 | `013496a5e1e27659e0dc1ed80499a81424c68c2496b1f89ea44eeb968722a71d` |
+
+Source/build revision: `9068477bf97914a7820d14cab21d00f8d577c3e8`.
+The candidate's rebuilt launcher SHA-256 is
+`dfe748fbf4d052abe30b371b66f248af7841d78e52579a2d021df6d97d5aebcd`.
+The private GUI report's installer SHA-256 matches that candidate's setup artifact.
+All three PNGs are byte-for-byte copies of `installed-after-continue.png`,
+`installed-first-welcome.png` and `installed-accounts.png` from the retained
+`source/.local/release-audit/installer-qa/setup-gui-9068477bf9/` evidence.
+
+This is development-host installer/startup/navigation evidence. It does not
+establish clean Windows behavior, successful Microsoft/Minecraft authorization,
+ownership, required-game-file installation or gameplay. AppID Review submission
+is not approval; those acceptance checks remain unverified. The candidate is
+unpublished and its metadata retains `publication_ready: false`. The site's
+Preview 4 download record is unchanged.
+
+The banner/icon are artwork rather than application captures. Retain the Preview 1
+files and their historical labels. Future screenshots must record their date,
+source/build and executable/image hashes, dimensions and actual tested state,
+with a privacy review. Never relabel old images or use mock screens as evidence.

@@ -48,11 +48,17 @@ new-client game session. Android has no verified APK.
 exact copies of the reviewed UGN source assets. Historical artwork is retained
 without being used as current branding.
 
-The two existing screenshots are unmodified December 15 UGN Worlds Preview 1
-captures. They remain explicitly historical and are not UGN Rust Launcher or
-Preview 4 evidence. See [capture provenance](screenshots/README.md). Add new GUI
-captures only after actual final-binary QA, visual privacy review and recording
-the source/build/binary/image hashes. Do not relabel old captures or add mockups.
+Three unmodified December 29 UGN Rust Launcher Preview 5 candidate captures show
+the installed launcher's welcome, signed-out Play and Accounts on the development
+PC. Their source is `9068477bf97914a7820d14cab21d00f8d577c3e8`; the installer and
+normal welcome/navigation checks do not establish owning-account setup/gameplay
+or clean Windows acceptance. The application remains unpublished.
+
+The two December 15 UGN Worlds Preview 1 images remain explicitly historical;
+they are not Preview 4 or new-candidate evidence. See [capture provenance](screenshots/README.md)
+for exact image and executable hashes. Add captures only after actual-binary QA,
+visual privacy review and recording their provenance. Do not relabel old images
+or add mockups.
 
 Preserve Horizon authors' copyrights, LGPL-3.0-or-later, earlier MIT grants and
 third-party notices with corresponding source and packages. Product branding
