@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="UGN Rust Launcher by UGN Studios, Universal Gaming Network">
+<defs><linearGradient id="sky" x2="1" y2="1"><stop stop-color="#081126"/><stop offset=".55" stop-color="#17153e"/><stop offset="1" stop-color="#30204f"/></linearGradient><linearGradient id="glow"><stop stop-color="#45deff"/><stop offset="1" stop-color="#925fff"/></linearGradient></defs>
+<rect width="1280" height="320" rx="24" fill="url(#sky)"/>
+<path d="M0 258h170l35-17h150l36 17h160l44-22h196l27 22h176l31-17h255v79H0z" fill="#080f25" opacity=".75"/>
+<g fill="#90b8f8" opacity=".65"><circle cx="60" cy="42" r="1"/><circle cx="304" cy="54" r="1.5"/><circle cx="670" cy="37" r="1"/><circle cx="1120" cy="62" r="1.5"/><circle cx="1234" cy="203" r="1"/><circle cx="1010" cy="266" r="1"/></g>
+<rect x="64" y="64" width="192" height="192" rx="44" fill="#131b38" stroke="url(#glow)" stroke-width="3"/>
+<text x="160" y="181" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="58" font-weight="800" letter-spacing="-2" fill="#f7f7ff">UGN</text>
+<path d="M119 212h82" stroke="url(#glow)" stroke-width="4" stroke-linecap="round"/>
+<text x="304" y="154" font-family="Segoe UI,Arial,sans-serif" font-size="64" font-weight="800" fill="#f7f7ff">UGN Rust Launcher</text>
+<text x="308" y="207" font-family="Segoe UI,Arial,sans-serif" font-size="25" fill="#bec9e9">UGN Studios · Universal Gaming Network</text>
+<path d="M308 234h240" stroke="url(#glow)" stroke-width="3" stroke-linecap="round"/>
+</svg>

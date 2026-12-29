@@ -1,65 +1,74 @@
-# UGN-Launcher
+# UGN Rust Launcher website
 
-Official UGN Worlds launcher website. The static site is served from `index.html`
-at <https://launcher.universalgaming.us/>. No build step is required.
+The UGN Studios project site is a static page served from `index.html` at
+<https://launcher.universalgaming.us/>. The website/distribution repository remains
+`Universal-Gaming/UGN-Launcher`; current application source is
+[Universal-Gaming/UGN-Rust-Launcher](https://github.com/Universal-Gaming/UGN-Rust-Launcher).
+There is no build step.
 
-The Windows download points to a versioned installer attached to a release in
-this repository. `downloads/windows.json` records the actual installer filename,
-URL, version, byte count, SHA-256 and corresponding source revision. The download
-card shows the same artifact details and links to this metadata.
+## Current and historical releases
 
-The release also includes the corresponding source archive and a link to the
-exact UGN-Worlds source commit. Preserve those links and upstream license notices
-with each versioned installer.
+UGN Rust Launcher is an unpublished development candidate. Its public Microsoft
+registration is configured and AppID Review was submitted, but submission is not
+approval. Real Minecraft authorization, owning-account installation, native Play
+and clean Windows acceptance remain unverified. Current product copy must not
+reuse older gameplay or installer evidence as a new release pass.
 
-Before publishing a new installer, verify its build, a clean installation, normal
-first-run setup and gameplay. Compute the final installer's SHA-256 and byte count;
-update the release metadata and download card from those observed values. Upload
-that exact file to the matching GitHub release before publishing the website link.
-Never publish placeholder hashes, incomplete releases or private complete-PC ZIPs.
+The only installer offered by this page is explicitly **Historical UGN Worlds
+Preview 4**, version `0.1.0-preview.4`. Keep its actual filename, size, SHA-256,
+release and source links synchronized with the unchanged `downloads/windows.json`.
+Do not rename that artifact or change its source revision to the new product.
+Its earlier separate-launcher/setup flow is historical, not the new player workflow.
 
-Public installers contain UGN program files, runtime support, required notices
-and the unchanged compatibility provider. Licensed game resources are prepared
-privately for each user during setup. Do not commit or upload private resources,
-account stores, authentication tokens, credentials or personal worlds.
+A new release needs the exact verified installer and portable files, matching
+committed source, hashes, publisher configuration, owner enforcement and real
+acceptance evidence. Upload and verify the exact release assets before adding
+new download links or changing metadata. Never use placeholder files, hashes,
+buttons, approval claims or incomplete/private-PC archives. This site change
+alone does not publish an application or complete acceptance.
 
-UGN Microsoft profile identity is separate from the compatibility provider's
-normal game ownership and multiplayer checks. Keep this distinction clear in
-the download instructions; local preview sessions remain single-player only.
+## Product boundaries
 
-Preview 3 adds automatic detection of compatible UGN resources and pinned
-Minecraft: Java Edition 26.3 files, with Detect game files and Browse game folder
-controls for rescanning or selecting a custom location. Setup reuses compatible
-files and obtains missing or damaged files through the normal account flow.
-Detection and reuse do not move or overwrite the source installation, worlds or
-account stores, and do not replace sign-in or ownership checks.
+The new source keeps game-account controls, authorized resource preparation and
+native Play in UGN. Public game access requires verified entitlement and matching
+identity; optional UGN profile identity does not supply either. Account-free
+local-preview/developer modes and fake sessions are refused by public builds.
+Private nondefault harnesses are test tooling, rejected by public packaging and
+excluded from authenticated acceptance. Recognized service outages may use only
+the same account's matching private owner proof, never authorize new downloads.
 
-Preview 4 adds a startup check of this repository's public Windows release
-metadata. It displays **Up to date** or asks the player to update. The player can
-defer the offer, review it later, or check manually. Updating opens the exact
-versioned Windows installer in the default browser; players save their game and
-close the launcher before running it. Existing Preview 3 and earlier users must
-install Preview 4 once to receive these notices. Network errors do not block play.
-Keep metadata and the installer card synchronized with each verified release.
+The site contains no simulated current launcher UI, account status or installation
+progress. The interactive voxel background is decorative. Server address copying
+does not establish live server availability, protocol compatibility or a successful
+new-client game session. Android has no verified APK.
 
-The Android port is in progress. No tested APK or matching Android release is
-available. Keep its card clear about that status and link the exact source
-revision's port report. Publish an Android download only after its native build,
-account flow, private resource preparation, controls and gameplay are tested.
+## Images and attribution
 
-The Screenshots section contains unmodified, visually reviewed Windows captures
-from the December 15 Preview 1 checks. Their historical version and signed-out
-account state are labeled; they must not be presented as Preview 4 captures.
-See [capture provenance](screenshots/README.md). The browser feature guide is
-illustrative and never reports a live installation or account state.
+`assets/ugn-rust-launcher-banner.svg` and `assets/ugn-rust-launcher-icon.png` are
+exact copies of the reviewed UGN source assets. Historical artwork is retained
+without being used as current branding.
 
-The Requirements and Installation help sections distinguish tested hardware
-from unestablished minimum specifications. Keep the Horizon foundation and its
-retained LGPL/MIT/third-party attribution visible when changing product copy.
-New site content does not upgrade an existing preview's verification status.
+The two existing screenshots are unmodified December 15 UGN Worlds Preview 1
+captures. They remain explicitly historical and are not UGN Rust Launcher or
+Preview 4 evidence. See [capture provenance](screenshots/README.md). Add new GUI
+captures only after actual final-binary QA, visual privacy review and recording
+the source/build/binary/image hashes. Do not relabel old captures or add mockups.
 
-For local review, serve this directory with `python -m http.server 8080`, then
-open `http://localhost:8080/`. Check desktop and narrow mobile layouts, both
-screenshots, section anchors, tab controls, server-address copying, all download
-metadata and the absence of console errors. Do not update a download URL until
-the exact matching release asset exists and its digest and size are verified.
+Preserve Horizon authors' copyrights, LGPL-3.0-or-later, earlier MIT grants and
+third-party notices with corresponding source and packages. Product branding
+does not replace those license obligations or imply Mojang/Microsoft affiliation.
+
+## Verification and publication
+
+Before publishing, review the actual desktop and narrow mobile page: no horizontal
+overflow, readable branding/hash details, genuine images, working anchors/help and
+server copying, correct current/historical status, and unchanged Preview 4 links
+and metadata. Check browser console and failed requests. Use an isolated local
+headless browser, not a person's existing browser profile.
+
+For a later authorized local preview, serve this directory with
+`python -m http.server 8080` and open `http://localhost:8080/`. Network/browser and
+live deployment checks must be recorded when actually performed, separately from
+static inspection. [VERIFICATION.md](VERIFICATION.md) preserves prior evidence
+and distinguishes the unpublished branding draft. No website publication or new
+release acceptance follows from editing these files.
