@@ -1,8 +1,8 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://launcher.universalgaming.us/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image>
       <image:loc>https://launcher.universalgaming.us/assets/ugn-rust-launcher-mark-v2.png</image:loc>
     </image:image>
@@ -21,7 +21,9 @@
     <image:image>
       <image:loc>https://launcher.universalgaming.us/screenshots/client-preview-1.png</image:loc>
     </image:image>
-    <image:image><image:loc>https://launcher.universalgaming.us/assets/ugn-rust-launcher-social-v2.jpg</image:loc></image:image>
+    <image:image>
+      <image:loc>https://launcher.universalgaming.us/assets/ugn-rust-launcher-social-v2.jpg</image:loc>
+    </image:image>
     <image:image>
       <image:loc>https://launcher.universalgaming.us/screenshots/ugn-rust-launcher-android-preview-6-portrait.png</image:loc>
     </image:image>
@@ -29,5 +31,16 @@
       <image:loc>https://launcher.universalgaming.us/screenshots/ugn-rust-launcher-android-preview-6-landscape.png</image:loc>
     </image:image>
   </url>
-  <url><loc>https://launcher.universalgaming.us/licenses/</loc><lastmod>2026-12-29</lastmod></url>
+  <url>
+    <loc>https://launcher.universalgaming.us/licenses/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://launcher.universalgaming.us/downloads/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://launcher.universalgaming.us/help/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
 </urlset>

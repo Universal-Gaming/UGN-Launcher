@@ -241,3 +241,71 @@ OS version. At 13:32 UTC December 29 the same four-viewport suite passed again,
 with thirty-two refreshed private captures in a separate evidence directory.
 The narrow download card was visually reviewed. All prior image/link/hash,
 interaction and width checks still passed; no historical evidence was replaced.
+
+
+## Professional Minecraft launcher website ? December 30, 2026
+
+This separate local redesign starts from the owner's deployed website revision
+`ab120dd8e788719adddefaabadc6f25b25691e65`. The earlier dated reports above retain
+their original scopes. They do not verify the new layout or current application.
+
+The player flow is now Home, Downloads and Help, with a separate Licensing page.
+UGN Studios is the primary identity and real application captures are the visual
+centerpiece. Customer pages have no source-repository promotion or upstream
+product-name marketing. Existing legal terms and attribution remain intact in
+Licensing, with an added exact-build corresponding-source inventory. Original
+Windows Preview 5, Android Preview 6 and historical Preview 1 PNGs and labels are
+preserved. No new application or gameplay screenshot was invented or relabeled.
+
+The cinematic intro, island/house exploration, audio and decorative game are no
+longer referenced by player pages. Their owner history is preserved. No MP3/MP4
+was fetched, played or modified for this redesign. Windows and Linux show their
+actual unpublished status. The existing signed Android APK remains explicitly
+an interface preview requiring a privately prepared resource ZIP; it does not
+perform automatic mobile resource setup. Its exact existing download, hash and
+emulator-only results remain separate from current development and game acceptance.
+
+The owner supplied a December 30 Mojang Enforcement batch-approval email; it
+confirms batch approval without naming a client ID. The final narrow diagnostic
+completed Microsoft device authorization/token exchange (HTTP 200), Xbox Live
+(200) and XSTS (200). Minecraft launcher/login and authentication/login_with_xbox
+both returned HTTP 403 with the allowlisted InvalidAppRegistration error and an
+application-registration information link. No entitlement or profile request was
+made. Application-specific approval/activation remains unresolved; these facts
+do not establish a rejection or game ownership result. No user email, headers,
+credentials or raw authentication responses are included. Authenticated resource
+installation and gameplay remain unverified. No new application release,
+update-feed promotion or manual-acceptance pass is asserted.
+
+Offline preservation checks passed for the exact owner analytics.js bytes,
+original visitor-counter function/service key/hostname rules, Bing ownership tag,
+emblem/social artwork, complete original UGN/Horizon/full-license legal sections,
+UGN-MDAL text, all PNGs, CNAME, robots and historical Windows metadata. Canonical,
+organization/site/page structured metadata and social-image identity are retained;
+descriptions now describe the launcher. Every existing image sitemap URL remains,
+with actual Downloads/Help URLs added. Local asset and cross-page anchor checks,
+unique IDs, JavaScript syntax and diff whitespace checks passed. Corresponding
+source remains available for each actual offered package. No legal terms were
+reinterpreted or changed.
+
+Final browser run finished at 2026-12-30T21:43:30.066Z.
+
+The final local suite passed at 1440x1000, 1280x900, 390x844 and 375x812. It checked
+real-image hashes/decoding, viewport bounds, visible/mobile navigation, mouse and
+keyboard platform/gallery tabs, URL-selected platforms, screenshot thumbnails,
+modal arrows/Escape/focus restoration, mobile touch swiping, help matching and
+no-result search, expanded file details, retained fragment redirects, actual
+server-address and checksum clipboard readback, exact APK links/hash and unchanged
+historical metadata. Forty-three fresh private captures were saved. Representative
+home, gallery and Downloads layouts were visually reviewed on desktop and mobile.
+No script exceptions, console errors, failed local assets or audio/video requests
+were found. Browser, temporary profile and local server were cleaned up.
+
+A separate stage in the same isolated browser fulfilled a synthetic canonical
+HTTPS origin entirely from local files, with every outgoing service request
+blocked. It verified no Google tag before consent, decline, settings reopen and
+opt-in behavior, and the unchanged visitor-counter URL. The Google request created
+after explicit test opt-in was blocked; no analytics event was sent to the service.
+The actual consent implementation was not modified. This stage is a local behavior
+check, not a live network or deployment result. The owner's live publication and
+exact deployed-byte checks remain separate steps.
